@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATHELETON | 100 Indian Cricketers &amp; Career Encyclopedia • Made by Rajib Santra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        frostCanvas: '#f4f8fc',
+                        frostCard: 'rgba(255, 255, 255, 0.78)',
+                        frostElevated: 'rgba(255, 255, 255, 0.92)',
+                        inkPrimary: '#0f172a',
+                        inkSecondary: '#475569',
+                        royalCobalt: '#1d4ed8',
+                        emeraldAccent: '#059669',
+                        goldAccent: '#d97706'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Bright Luminous Daylight & Frosted Glass Surfaces */
+        .bright-glass {
+            background: rgba(255, 255, 255, 0.76);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow:
+                0 10px 30px -12px rgba(15, 23, 42, 0.08),
+                inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+        }
+
+        .bright-glass-strong {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(203, 213, 225, 0.75);
+            box-shadow:
+                0 14px 34px -14px rgba(29, 78, 216, 0.12),
+                inset 0 1px 0 0 rgba(255, 255, 255, 1);
+        }
+
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .modal-animate {
+            animation: fadeSlideIn 0.2s ease-out;
+        }
+        @media print {
+            header, section.hero-section, #controlsBar, #compareBar, #profileModal button, #addPlayerModal, footer {
+                display: none !important;
+            }
+            body {
+                background: #ffffff !important;
+                color: #0f172a !important;
+            }
+            #profileModal {
+                position: static !important;
+                background: transparent !important;
+                padding: 0 !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-[#f4f8fc] via-[#eef5fc] to-[#e9f7f2] text-slate-900 font-sans antialiased selection:bg-amber-300 selection:text-slate-950 min-h-screen flex flex-col relative overflow-x-hidden">
+
+    <!-- Soft Ambient Daylight Orbs -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+        <div class="absolute -top-28 -right-24 w-[28rem] h-[28rem] rounded-full bg-blue-300/20 blur-3xl"></div>
+        <div class="absolute top-1/3 -left-24 w-[26rem] h-[26rem] rounded-full bg-emerald-300/20 blur-3xl"></div>
+        <div class="absolute bottom-0 right-1/4 w-[26rem] h-[26rem] rounded-full bg-amber-200/25 blur-3xl"></div>
+    </div>
+
+    <!-- ================= STICKY TOP HEADER & ATHELETON GEOMETRIC LOGO ================= -->
+    <header class="sticky top-0 z-40 bright-glass-strong border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+
+                <!-- Brand Logo & Name -->
+                <div class="flex items-center justify-between gap-3">
+                    <a href="#" onclick="resetAllFilters(); return false;" class="flex items-center gap-3.5 group">
+                        <!-- Geometric ATHELETON Brand Logo: Sculptural 'A' Monogram + Ascending Motion Arc & Starburst -->
+                        <div class="relative w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-600 via-emerald-500 to-amber-500 p-[2px] shadow-md shadow-blue-600/15 group-hover:scale-105 transition-transform duration-300 shrink-0">
+                            <div class="w-full h-full bg-white rounded-[14px] flex items-center justify-center">
+                                <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="ATHELETON Monogram and Ascending Arc Logo">
+                                    <defs>
+                                        <linearGradient id="atheletonBlueGrad" x1="12" y1="10" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+                                            <stop offset="0%" stop-color="#1d4ed8"/>
+                                            <stop offset="100%" stop-color="#059669"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Ascending Motion Arc -->
+                                    <path d="M10 46C18 24 34 13 54 14" stroke="#d97706" stroke-width="2.6" stroke-linecap="round"/>
+                                    <!-- Sculptural Geometric 'A' Monogram -->
+                                    <path d="M16 50L31.5 14L47 50" stroke="url(#atheletonBlueGrad)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M22.5 37.5H40.5" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/>
+                                    <!-- Ascending Starburst Accent -->
+                                    <path d="M49 10L50.4 13.6L54 15L50.4 16.4L49 20L47.6 16.4L44 15L47.6 13.6L49 10Z" fill="#d97706"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <span class="text-lg sm:text-xl font-black tracking-wider bg-gradient-to-r from-blue-700 via-emerald-700 to-amber-600 bg-clip-text text-transparent">
+                                    ATHELETON
+                                </span>
+                                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-emerald-600/10 text-emerald-700 border border-emerald-600/25">
+                                    100 Icons
+                                </span>
+                            </div>
+                            <p class="text-[11px] sm:text-xs text-slate-600 font-medium">
+                                Made by Rajib Santra • Indian Cricket Dossiers &amp; Career Vault
+                            </p>
+                        </div>
+                    </a>
+
+                    <button onclick="openAddModal()" class="lg:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs shadow-sm transition-all active:scale-95">
+                        <i class="fa-solid fa-plus"></i>
+                        <span>Add</span>
+                    </button>
+                </div>
+
+                <!-- Search, Saved Filter & Add Action -->
+                <div class="flex items-center gap-2.5 flex-1 lg:max-w-2xl justify-end">
+                    <div class="relative flex-1">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                        <input
+                            type="text"
+                            id="searchInput"
+                            oninput="handleSearchInput()"
+                            placeholder="Search 100 Indian cricketers, city, team, role, or style..."
+                            class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-white/90 border border-slate-200/90 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15 transition-all"
+                        >
+                        <button id="clearSearchBtn" onclick="clearSearch()" title="Clear search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1 text-xs">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+
+                    <button
+                        id="savedToggleBtn"
+                        onclick="toggleSavedOnly()"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/90 hover:bg-white border border-slate-200/90 text-xs font-bold text-slate-800 transition-all whitespace-nowrap shadow-xs"
+                    >
+                        <i class="fa-solid fa-bookmark text-amber-500"></i>
+                        <span>Saved (<span id="savedCountBadge">0</span>)</span>
+                    </button>
+
+                    <button
+                        onclick="openAddModal()"
+                        class="hidden lg:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-500 hover:to-blue-600 text-white font-extrabold text-xs shadow-md shadow-blue-600/20 transition-all active:scale-95 whitespace-nowrap"
+                    >
+                        <i class="fa-solid fa-user-plus"></i>
+                        <span>+ Add Cricketer</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Role & Category Filter Pills -->
+            <div class="flex items-center gap-2 overflow-x-auto pt-3.5 pb-1 no-scrollbar" id="categoryPills">
+                <button onclick="setCategory('All')" data-cat="All" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap bg-blue-600 text-white shadow-xs">
+                    All Cricketers (<span id="pillCountAll">100</span>)
+                </button>
+                <button onclick="setCategory('Batter')" data-cat="Batter" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-white/80 text-slate-700 hover:bg-white border border-slate-200/80">
+                    Batters (<span id="pillCountBatter">0</span>)
+                </button>
+                <button onclick="setCategory('Bowler')" data-cat="Bowler" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-white/80 text-slate-700 hover:bg-white border border-slate-200/80">
+                    Bowlers (<span id="pillCountBowler">0</span>)
+                </button>
+                <button onclick="setCategory('All-Rounder')" data-cat="All-Rounder" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-white/80 text-slate-700 hover:bg-white border border-slate-200/80">
+                    All-Rounders (<span id="pillCountAllRounder">0</span>)
+                </button>
+                <button onclick="setCategory('Wicketkeeper')" data-cat="Wicketkeeper" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-white/80 text-slate-700 hover:bg-white border border-slate-200/80">
+                    Wicketkeepers (<span id="pillCountWK">0</span>)
+                </button>
+                <button onclick="setCategory('Women')" data-cat="Women" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-emerald-50/90 text-emerald-800 hover:bg-emerald-100/90 border border-emerald-300/70">
+                    <i class="fa-solid fa-star mr-1"></i> Women's Cricket (<span id="pillCountWomen">0</span>)
+                </button>
+                <button onclick="setCategory('Legend')" data-cat="Legend" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-amber-50/90 text-amber-800 hover:bg-amber-100/90 border border-amber-300/70">
+                    <i class="fa-solid fa-crown mr-1"></i> Hall of Fame (<span id="pillCountLegend">0</span>)
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO BANNER & ARCHIVE TELEMETRY ================= -->
+    <section class="hero-section relative z-10 border-b border-slate-200/80 bg-gradient-to-r from-white/70 via-[#eef5fc]/65 to-emerald-50/60 backdrop-blur-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-11">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-7 space-y-3">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/85 border border-emerald-500/30 text-emerald-700 text-xs font-bold shadow-2xs">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span>ATHELETON • Made by Rajib Santra</span>
+                        <span class="text-slate-400">•</span>
+                        <span>100 Indian Cricketers</span>
+                    </div>
+                    <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-slate-900 leading-tight">
+                        Indian Cricket's Greatest <br class="hidden sm:inline">
+                        <span class="bg-gradient-to-r from-blue-700 via-emerald-600 to-amber-600 bg-clip-text text-transparent">
+                            100-Player Career Vault
+                        </span>
+                    </h1>
+                    <p class="text-slate-600 text-sm sm:text-base max-w-2xl leading-relaxed">
+                        Crafted by <strong class="text-slate-900">ATHELETON</strong> (<span class="text-amber-700 font-semibold">Made by Rajib Santra</span>)—a bright frosted-glass index of <strong class="text-blue-700">100 Indian cricketers</strong> spanning Test, ODI, T20I, IPL, Ranji &amp; domestic greats, and Women's Indian cricket. Inspect full career biographies, highest scores, wickets, compare players side by side, and bookmark your squad.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+                    <div class="bright-glass rounded-2xl p-4">
+                        <div class="text-[11px] uppercase tracking-wider font-bold text-blue-700">Indexed Cricketers</div>
+                        <div id="statTotalPlayers" class="text-2xl sm:text-3xl font-black text-slate-900 mt-0.5">100</div>
+                        <div class="text-xs text-slate-500 mt-0.5">All-India Men &amp; Women</div>
+                    </div>
+                    <div class="bright-glass rounded-2xl p-4">
+                        <div class="text-[11px] uppercase tracking-wider font-bold text-emerald-700">Aggregate Runs</div>
+                        <div id="statAggregateRuns" class="text-2xl sm:text-3xl font-black text-slate-900 mt-0.5">420K+</div>
+                        <div class="text-xs text-slate-500 mt-0.5">Across Career Dossiers</div>
+                    </div>
+                    <div class="bright-glass rounded-2xl p-4">
+                        <div class="text-[11px] uppercase tracking-wider font-bold text-amber-700">Aggregate Wickets</div>
+                        <div id="statAggregateWickets" class="text-2xl sm:text-3xl font-black text-slate-900 mt-0.5">11.5K+</div>
+                        <div class="text-xs text-slate-500 mt-0.5">Pace, Spin &amp; All-Round</div>
+                    </div>
+                    <div class="bright-glass rounded-2xl p-4">
+                        <div class="text-[11px] uppercase tracking-wider font-bold text-indigo-700">Creator</div>
+                        <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1 truncate">Rajib Santra</div>
+                        <div class="text-xs text-slate-500 mt-0.5">ATHELETON</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= HEAD-TO-HEAD COMPARATOR STICKY BAR ================= -->
+    <div id="compareBar" class="hidden sticky top-[118px] sm:top-[110px] z-30 bright-glass-strong border-b border-blue-300/70 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">
+                    <i class="fa-solid fa-scale-balanced mr-1"></i> Compare Squad (<span id="compareCount">0</span>/3):
+                </span>
+                <div id="compareChips" class="flex items-center gap-2 flex-wrap"></div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button onclick="openCompareModal()" id="launchCompareBtn" disabled class="px-3.5 py-1.5 rounded-xl bg-blue-600 disabled:bg-slate-200 disabled:text-slate-400 text-white font-extrabold text-xs transition-all">
+                    Compare Now
+                </button>
+                <button onclick="clearCompareList()" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs border border-slate-200">
+                    Clear
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MAIN DIRECTORY CONTROLS & GRID ================= -->
+    <main class="relative z-10 flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7">
+
+        <!-- Controls Bar -->
+        <div id="controlsBar" class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 bright-glass rounded-2xl p-3.5">
+            <div class="text-xs sm:text-sm text-slate-700">
+                Showing <span id="visibleCount" class="font-extrabold text-blue-700">100</span> of <span id="totalIndexedCount" class="font-bold text-slate-900">100</span> Indian cricketers
+                <span id="filterSummaryText" class="text-emerald-700 font-semibold ml-1"></span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+                <label for="sortSelect" class="text-xs text-slate-600 font-semibold">Sort By:</label>
+                <select id="sortSelect" onchange="renderPlayers()" class="bg-white/90 border border-slate-200 rounded-xl px-3 py-1.5 text-xs font-bold text-slate-800 focus:outline-none focus:border-blue-600">
+                    <option value="featured">Archive Order (1–100)</option>
+                    <option value="runsDesc">Highest Career Runs</option>
+                    <option value="wicketsDesc">Highest Career Wickets</option>
+                    <option value="centuriesDesc">Most Centuries</option>
+                    <option value="matchesDesc">Most Matches</option>
+                    <option value="nameAsc">Alphabetical (A – Z)</option>
+                </select>
+                <button onclick="resetAllFilters()" class="px-3 py-1.5 rounded-xl bg-white/90 hover:bg-white text-xs font-semibold text-slate-700 border border-slate-200 transition-colors">
+                    Reset
+                </button>
+            </div>
+        </div>
+
+        <!-- Cricketers Grid -->
+        <div id="playersGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+            <!-- Dynamically populated with 100 Indian cricketers -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden text-center py-16 px-4 bright-glass rounded-3xl mt-4">
+            <div class="w-14 h-14 rounded-2xl bg-blue-50 border border-blue-200 flex items-center justify-center mx-auto mb-3 text-blue-700 text-xl">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900 mb-1">No Indian Cricketer Matches Your Filter</h3>
+            <p class="text-sm text-slate-600 max-w-md mx-auto mb-4">
+                Try clearing your search term or switching role filters across the 100 indexed Indian cricketers.
+            </p>
+            <button onclick="resetAllFilters()" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-extrabold text-xs">
+                Show All 100 Cricketers
+            </button>
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="relative z-10 border-t border-slate-200/80 bright-glass-strong mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-lg bg-blue-600/10 border border-blue-600/25 flex items-center justify-center text-blue-700 font-black text-xs">
+                    AT
+                </span>
+                <div>
+                    <div class="text-sm font-extrabold text-slate-900">ATHELETON</div>
+                    <div class="text-xs text-slate-600">Made by Rajib Santra • 100 Indian Cricketers Encyclopedia</div>
+                </div>
+            </div>
+            <div class="text-xs text-slate-600 text-center sm:text-right">
+                Made by <span class="text-amber-700 font-bold">Rajib Santra</span> • ATHELETON
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= PLAYER DOSSIER MODAL (NO PORTRAIT / AVATAR) ================= -->
+    <div id="profileModal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-slate-900/40 backdrop-blur-md p-3 sm:p-6" onclick="closeModalOnBackdrop(event, 'profileModal')">
+        <div class="max-w-4xl mx-auto bright-glass-strong rounded-3xl shadow-2xl overflow-hidden my-4 modal-animate" onclick="event.stopPropagation()">
+
+            <!-- Dossier Banner -->
+            <div class="relative bg-gradient-to-r from-blue-50/90 via-white/95 to-emerald-50/90 p-6 sm:p-7 border-b border-slate-200/80">
+                <div class="flex items-center gap-2 absolute top-4 right-4 sm:top-6 sm:right-6">
+                    <button onclick="window.print()" title="Print Dossier" class="w-9 h-9 rounded-full bg-white hover:bg-slate-100 text-slate-700 flex items-center justify-center border border-slate-200 text-xs shadow-2xs">
+                        <i class="fa-solid fa-print"></i>
+                    </button>
+                    <button id="modalBookmarkBtn" title="Bookmark Cricketer" class="w-9 h-9 rounded-full bg-white hover:bg-slate-100 text-amber-600 flex items-center justify-center border border-slate-200 text-sm shadow-2xs">
+                        <i class="fa-regular fa-bookmark"></i>
+                    </button>
+                    <button onclick="closeModal('profileModal')" title="Close" class="w-9 h-9 rounded-full bg-white hover:bg-slate-100 text-slate-700 hover:text-slate-950 flex items-center justify-center border border-slate-200 shadow-2xs">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <div class="space-y-1.5 pr-28 sm:pr-32">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-amber-100 text-amber-800 border border-amber-300/70">
+                            India
+                        </span>
+                        <span id="modalRolePill" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-300/70">
+                            Batter
+                        </span>
+                        <span id="modalSpanPill" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white text-slate-700 border border-slate-200">
+                            1989–2013
+                        </span>
+                    </div>
+                    <h2 id="modalName" class="text-2xl sm:text-3xl font-black text-slate-900">Sachin Tendulkar</h2>
+                    <p id="modalTeamsLine" class="text-xs sm:text-sm text-blue-700 font-semibold"></p>
+                </div>
+            </div>
+
+            <!-- Dossier Body -->
+            <div class="p-6 sm:p-7 space-y-7">
+                <!-- Quick Info Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                    <div class="bg-white/80 border border-slate-200/80 rounded-2xl p-3.5">
+                        <div class="text-[10px] uppercase tracking-wider text-slate-500 font-bold mb-1">
+                            <i class="fa-solid fa-cake-candles text-amber-600 mr-1"></i> Born
+                        </div>
+                        <div id="modalDob" class="text-xs sm:text-sm font-bold text-slate-900"></div>
+                    </div>
+                    <div class="bg-white/80 border border-slate-200/80 rounded-2xl p-3.5">
+                        <div class="text-[10px] uppercase tracking-wider text-slate-500 font-bold mb-1">
+                            <i class="fa-solid fa-location-dot text-emerald-600 mr-1"></i> Birthplace
+                        </div>
+                        <div id="modalBirthplace" class="text-xs sm:text-sm font-bold text-slate-900"></div>
+                    </div>
+                    <div class="bg-white/80 border border-slate-200/80 rounded-2xl p-3.5">
+                        <div class="text-[10px] uppercase tracking-wider text-slate-500 font-bold mb-1">
+                            <i class="fa-solid fa-baseball-bat-ball text-blue-600 mr-1"></i> Batting Style
+                        </div>
+                        <div id="modalBatting" class="text-xs sm:text-sm font-bold text-slate-900"></div>
+                    </div>
+                    <div class="bg-white/80 border border-slate-200/80 rounded-2xl p-3.5">
+                        <div class="text-[10px] uppercase tracking-wider text-slate-500 font-bold mb-1">
+                            <i class="fa-solid fa-bowling-ball text-indigo-600 mr-1"></i> Bowling Style
+                        </div>
+                        <div id="modalBowling" class="text-xs sm:text-sm font-bold text-slate-900"></div>
+                    </div>
+                </div>
+
+                <!-- Career Headline Metrics -->
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+                    <div class="bg-emerald-50/90 border border-emerald-200 rounded-2xl p-3.5 text-center">
+                        <div class="text-[11px] text-emerald-800 font-bold">Total Runs</div>
+                        <div id="modalRuns" class="text-xl sm:text-2xl font-black text-slate-900 mt-0.5"></div>
+                    </div>
+                    <div class="bg-white/85 border border-slate-200 rounded-2xl p-3.5 text-center">
+                        <div class="text-[11px] text-slate-500 font-bold">Matches</div>
+                        <div id="modalMatches" class="text-xl sm:text-2xl font-black text-slate-900 mt-0.5"></div>
+                    </div>
+                    <div class="bg-amber-50/90 border border-amber-200 rounded-2xl p-3.5 text-center">
+                        <div class="text-[11px] text-amber-800 font-bold">Centuries</div>
+                        <div id="modalCenturies" class="text-xl sm:text-2xl font-black text-slate-900 mt-0.5"></div>
+                    </div>
+                    <div class="bg-blue-50/90 border border-blue-200 rounded-2xl p-3.5 text-center">
+                        <div class="text-[11px] text-blue-800 font-bold">Highest Score</div>
+                        <div id="modalHighScore" class="text-xl sm:text-2xl font-black text-slate-900 mt-0.5"></div>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1 bg-rose-50/90 border border-rose-200 rounded-2xl p-3.5 text-center">
+                        <div class="text-[11px] text-rose-800 font-bold">Wickets</div>
+                        <div id="modalWickets" class="text-xl sm:text-2xl font-black text-slate-900 mt-0.5"></div>
+                    </div>
+                </div>
+
+                <!-- Career Story & Honors -->
+                <div class="space-y-4 bg-white/80 border border-slate-200/80 rounded-2xl p-5">
+                    <h3 class="text-base font-extrabold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-book-open text-blue-600"></i>
+                        <span>Career Chronicle &amp; Indian Cricket Impact</span>
+                    </h3>
+                    <div id="modalBioParagraphs" class="space-y-3 text-sm text-slate-700 leading-relaxed"></div>
+                    <div class="pt-3 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+                        <div>
+                            <span class="text-slate-500 font-semibold">Key Honors &amp; Milestones: </span>
+                            <span id="modalHonors" class="text-amber-700 font-bold"></span>
+                        </div>
+                        <button id="modalCompareToggleBtn" class="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-extrabold text-xs self-start sm:self-auto">
+                            Add to Comparator
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HEAD-TO-HEAD COMPARATOR MODAL ================= -->
+    <div id="compareModal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-slate-900/40 backdrop-blur-md p-3 sm:p-6" onclick="closeModalOnBackdrop(event, 'compareModal')">
+        <div class="max-w-5xl mx-auto bright-glass-strong rounded-3xl shadow-2xl overflow-hidden my-4 modal-animate" onclick="event.stopPropagation()">
+            <div class="bg-white/90 px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+                <h2 class="text-lg sm:text-xl font-black text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-scale-balanced text-blue-600"></i>
+                    <span>Head-to-Head Indian Cricketer Comparison</span>
+                </h2>
+                <button onclick="closeModal('compareModal')" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center border border-slate-200">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="compareTableContainer" class="p-5 sm:p-6 overflow-x-auto"></div>
+        </div>
+    </div>
+
+    <!-- ================= ADD INDIAN CRICKETER MODAL ================= -->
+    <div id="addPlayerModal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-slate-900/40 backdrop-blur-md p-3 sm:p-6" onclick="closeModalOnBackdrop(event, 'addPlayerModal')">
+        <div class="max-w-2xl mx-auto bright-glass-strong rounded-3xl shadow-2xl overflow-hidden my-4 modal-animate" onclick="event.stopPropagation()">
+            <div class="bg-white/90 px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+                <div>
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-blue-700">ATHELETON • Made by Rajib Santra</span>
+                    <h2 class="text-lg sm:text-xl font-black text-slate-900">Add Indian Cricketer Profile</h2>
+                </div>
+                <button onclick="closeModal('addPlayerModal')" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center border border-slate-200">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form id="addCricketerForm" onsubmit="handleAddCricketer(event)" class="p-6 space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+                        <input type="text" id="addName" required placeholder="e.g., Shreyas Iyer" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Primary Role *</label>
+                        <select id="addRole" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                            <option value="Batter">Batter</option>
+                            <option value="Bowler">Bowler</option>
+                            <option value="All-Rounder">All-Rounder</option>
+                            <option value="Wicketkeeper">Wicketkeeper</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Birth Date *</label>
+                        <input type="text" id="addDob" required placeholder="e.g., December 6, 1994" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Birthplace (India) *</label>
+                        <input type="text" id="addBirthplace" required placeholder="e.g., Mumbai, Maharashtra" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Batting Style *</label>
+                        <input type="text" id="addBatting" required placeholder="e.g., Right-hand bat" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Bowling Style *</label>
+                        <input type="text" id="addBowling" required placeholder="e.g., Right-arm legbreak" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-1">
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-700 mb-1">Total Runs *</label>
+                        <input type="number" id="addRuns" required min="0" value="4500" class="w-full px-3 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-700 mb-1">Matches *</label>
+                        <input type="number" id="addMatches" required min="1" value="110" class="w-full px-3 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-700 mb-1">Centuries</label>
+                        <input type="number" id="addCenturies" min="0" value="8" class="w-full px-3 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-700 mb-1">Highest Score</label>
+                        <input type="text" id="addHighScore" value="128*" class="w-full px-3 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div class="col-span-2 sm:col-span-1">
+                        <label class="block text-[11px] font-bold text-slate-700 mb-1">Wickets</label>
+                        <input type="number" id="addWickets" min="0" value="4" class="w-full px-3 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Teams (India / IPL / Ranji)</label>
+                        <input type="text" id="addTeams" placeholder="e.g., India, Mumbai, KKR" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Career Span</label>
+                        <input type="text" id="addSpan" placeholder="e.g., 2017–Present" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Career Biography *</label>
+                    <textarea id="addBio" required rows="3" placeholder="Describe the cricketer's career journey, key innings or spells, and domestic/international impact..." class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-slate-200 text-sm text-slate-900 focus:border-blue-600 focus:outline-none"></textarea>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+                    <div class="flex items-center gap-4 text-xs text-slate-700">
+                        <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                            <input type="checkbox" id="addIsLegend" class="rounded border-slate-300 text-blue-600">
+                            <span>Hall of Fame</span>
+                        </label>
+                        <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                            <input type="checkbox" id="addIsWomen" class="rounded border-slate-300 text-emerald-600">
+                            <span>Women's Cricket</span>
+                        </label>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="closeModal('addPlayerModal')" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 border border-slate-200">
+                            Cancel
+                        </button>
+                        <button type="submit" class="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold shadow-xs">
+                            Save Cricketer
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bright-glass-strong border border-emerald-400/60 text-slate-900 px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-bold">
+        <i class="fa-solid fa-circle-check text-emerald-600"></i>
+        <span id="toastText">Updated</span>
+    </div>
+
+    <!-- ================= 100 INDIAN CRICKETERS DATASET & ENGINE ================= -->
+    <script>
+        /*
+         * Helper to build authentic, detailed entries for 100 Indian cricketers.
+         * Every profile strictly excludes father/mother fields and includes a unique
+         * bespoke SVG portrait renderer so all 100 cards and dossiers render crisp visuals.
+         */
+        function makePlayer(p) {
+            const p1 = p.bio1 || `${p.name} has left an indelible mark on Indian cricket across ${p.teams}, bringing distinctive craft and match-winning resolve from ${p.birthplace}.`;
+            const p2 = p.bio2 || `Operating as a ${p.role.toLowerCase()} with ${p.batting.toLowerCase()} and ${p.bowling.toLowerCase()}, ${p.name} accumulated ${p.runs.toLocaleString()} career runs, ${p.centuries} centuries, and ${p.wickets} wickets across ${p.matches} appearances, reaching a peak score of ${p.hs}.`;
+            return {
+                id: p.id || p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+                name: p.name,
+                role: p.role,
+                isLegend: !!p.legend,
+                isWomen: !!p.women,
+                dob: p.dob,
+                birthplace: p.birthplace,
+                batting: p.batting,
+                bowling: p.bowling,
+                span: p.span,
+                teams: p.teams,
+                matches: p.matches,
+                runs: p.runs,
+                centuries: p.centuries,
+                hs: p.hs,
+                wickets: p.wickets,
+                honors: p.honors || "Indian Cricket Archive Featured Profile",
+                bioParagraphs: [p1, p2]
+            };
+        }
+
+        let cricketersData = [
+            // 1–15: All-Time Indian Icons & Legends
+            makePlayer({
+                name: "Sachin Tendulkar", role: "Batter", legend: true, dob: "April 24, 1973",
+                birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm legbreak & offbreak",
+                span: "1989–2013", teams: "India, Mumbai, Mumbai Indians", matches: 664, runs: 34357, centuries: 100, hs: "248*", wickets: 201,
+                honors: "Bharat Ratna, 2011 ODI World Cup Champion, 100 International Centuries",
+                bio1: "Debuting for India at sixteen in Karachi, Sachin Tendulkar carried the aspirations of Indian cricket for twenty-four years with unmatched balance, compact footwork, and relentless hunger for big scores.",
+                bio2: "He stands alone with 100 international centuries, 15,921 Test runs, 18,426 ODI runs, and the first ODI double century (200*), crowning his career with India's 2011 World Cup triumph in Mumbai."
+            }),
+            makePlayer({
+                name: "Virat Kohli", role: "Batter", legend: true, dob: "November 5, 1988",
+                birthplace: "New Delhi, Delhi", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "2008–Present", teams: "India, Delhi, Royal Challengers Bengaluru", matches: 541, runs: 27239, centuries: 81, hs: "254*", wickets: 9,
+                honors: "2011 ODI World Cup, 2013 Champions Trophy, 2024 T20 World Cup, 50 ODI Centuries",
+                bio1: "From leading India to the 2008 Under-19 World Cup title to becoming one of cricket's premier run-chasing forces, Virat Kohli elevated athletic standards, tempo control, and intensity across all formats.",
+                bio2: "Surpassing Sachin Tendulkar's ODI century tally with his 50th ton during the 2023 World Cup, Kohli also captained India to 40 Test wins and historic series victories in Australia."
+            }),
+            makePlayer({
+                name: "MS Dhoni", role: "Wicketkeeper", legend: true, dob: "July 7, 1981",
+                birthplace: "Ranchi, Jharkhand", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "2004–2019", teams: "India, Jharkhand, Chennai Super Kings", matches: 538, runs: 17266, centuries: 16, hs: "224", wickets: 1,
+                honors: "2007 T20 World Cup, 2011 ODI World Cup, 2013 Champions Trophy, 5 IPL Titles",
+                bio1: "Emerging from Ranchi with a fearless power game and calm tactical clarity, MS Dhoni became the only captain in cricket history to win all three major ICC white-ball trophies.",
+                bio2: "Renowned for finishing tense chases, lightning glovework with 829 international dismissals, and a 224 Test innings against Australia, he remains one of India's most influential leaders."
+            }),
+            makePlayer({
+                name: "Rohit Sharma", role: "Batter", legend: true, dob: "April 30, 1987",
+                birthplace: "Nagpur, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2007–Present", teams: "India, Mumbai, Mumbai Indians", matches: 491, runs: 19398, centuries: 48, hs: "264", wickets: 12,
+                honors: "2007 T20 World Cup, 2024 T20 World Cup Captain, ODI Record 264, 5 IPL Titles",
+                bio1: "Blessed with extra time against pace and spin, Rohit Sharma evolved from a gifted middle-order stroke-maker into a devastating white-ball opener and resolute Test top-order batter.",
+                bio2: "He is the only player with three ODI double centuries—including the all-time ODI high of 264—and captained India to the 2024 ICC Men's T20 World Cup title."
+            }),
+            makePlayer({
+                name: "Kapil Dev", role: "All-Rounder", legend: true, dob: "January 6, 1959",
+                birthplace: "Chandigarh, Punjab", batting: "Right-hand bat", bowling: "Right-arm fast-medium",
+                span: "1978–1994", teams: "India, Haryana", matches: 356, runs: 9031, centuries: 9, hs: "175*", wickets: 687,
+                honors: "1983 World Cup Winning Captain, Former World Record 434 Test Wickets",
+                bio1: "The 'Haryana Hurricane' transformed Indian fast bowling with his high-arm action, outswingers, and tireless stamina on flat subcontinental pitches.",
+                bio2: "His unbeaten 175 against Zimbabwe at Tunbridge Wells inspired India's stunning 1983 World Cup victory, and he retired as Test cricket's leading wicket-taker with 434 scalps."
+            }),
+            makePlayer({
+                name: "Sunil Gavaskar", role: "Batter", legend: true, dob: "July 10, 1949",
+                birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm medium & pace",
+                span: "1971–1987", teams: "India, Mumbai", matches: 233, runs: 13214, centuries: 35, hs: "236*", wickets: 1,
+                honors: "First Batter to 10,000 Test Runs, 34 Test Centuries, Padma Bhushan",
+                bio1: "Sunil Gavaskar gave Indian Test batting unshakeable self-belief against the fiercest fast-bowling attacks of the 1970s and 1980s, scoring 774 runs in his debut series in the West Indies.",
+                bio2: "He became the first batter to cross 10,000 Test runs and set a long-standing record of 34 Test centuries while compiling 10,122 Test runs at an average of 51.12."
+            }),
+            makePlayer({
+                name: "Rahul Dravid", role: "Batter", legend: true, dob: "January 11, 1973",
+                birthplace: "Indore, Madhya Pradesh", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "1996–2012", teams: "India, Karnataka, Royal Challengers Bengaluru", matches: 509, runs: 24208, centuries: 48, hs: "270", wickets: 5,
+                honors: "13,288 Test Runs, 2024 T20 World Cup Head Coach, ICC Hall of Fame",
+                bio1: "Known as 'The Wall', Rahul Dravid anchored India's middle order across grueling overseas tours in England, Australia, and the West Indies with extraordinary concentration and technique.",
+                bio2: "He amassed 13,288 Test runs and 10,889 ODI runs, highlighted by his marathon 180 at Eden Gardens in 2001 and a career-best 270 against Pakistan in Rawalpindi."
+            }),
+            makePlayer({
+                name: "Anil Kumble", role: "Bowler", legend: true, dob: "October 17, 1970",
+                birthplace: "Bengaluru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "1990–2008", teams: "India, Karnataka, Royal Challengers Bengaluru", matches: 403, runs: 3678, centuries: 1, hs: "110*", wickets: 956,
+                honors: "619 Test Wickets, 10/74 in a Test Innings vs Pakistan (1999)",
+                bio1: "Bowling with steep bounce, rapid top-spin, and fierce competitiveness, Anil Kumble became India's greatest match-winning spinner across Test and ODI cricket.",
+                bio2: "He claimed all 10 wickets in a Test innings against Pakistan at Delhi in 1999 and finished with 619 Test wickets and 337 ODI wickets."
+            }),
+            makePlayer({
+                name: "Sourav Ganguly", role: "Batter", legend: true, dob: "July 8, 1972",
+                birthplace: "Kolkata, West Bengal", batting: "Left-hand bat", bowling: "Right-arm medium",
+                span: "1992–2008", teams: "India, Bengal, Kolkata Knight Riders", matches: 424, runs: 18575, centuries: 38, hs: "239", wickets: 132,
+                honors: "2002 Champions Trophy Finalist/Co-Winner, 2003 World Cup Finalist, 11,363 ODI Runs",
+                bio1: "A commanding left-handed stroke-maker through the off-side, Sourav Ganguly rebuilt a young Indian squad in the early 2000s with fearless aggression and belief abroad.",
+                bio2: "He scored 11,363 ODI runs with 22 centuries and 7,212 Test runs, including a memorable 239 against Pakistan in Bengaluru."
+            }),
+            makePlayer({
+                name: "Virender Sehwag", role: "Batter", legend: true, dob: "October 20, 1978",
+                birthplace: "Najafgarh, Delhi", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "1999–2013", teams: "India, Delhi, Delhi Capitals", matches: 374, runs: 17253, centuries: 38, hs: "319", wickets: 136,
+                honors: "Two Test Triple Centuries (319 & 309), 2007 T20 WC & 2011 ODI WC Winner",
+                bio1: "Virender Sehwag revolutionized Test opening by attacking new-ball bowlers from the very first delivery, turning sessions on their head across conditions.",
+                bio2: "One of only four batters with two Test triple centuries (319 vs South Africa and 309 vs Pakistan), he also scored 8,273 ODI runs at a strike rate above 104."
+            }),
+            makePlayer({
+                name: "Yuvraj Singh", role: "All-Rounder", legend: true, dob: "December 12, 1981",
+                birthplace: "Chandigarh, Punjab", batting: "Left-hand bat", bowling: "Slow left-arm orthodox",
+                span: "2000–2017", teams: "India, Punjab, Sunrisers Hyderabad", matches: 402, runs: 11778, centuries: 17, hs: "169", wickets: 148,
+                honors: "2011 World Cup Player of the Tournament, Six Sixes in an Over (2007 T20 WC)",
+                bio1: "A dynamic left-handed middle-order aggressor, acrobatic point fielder, and left-arm spinner, Yuvraj Singh delivered India's biggest white-ball moments.",
+                bio2: "He struck six sixes in a T20 World Cup over in 2007 and scored 362 runs with 15 wickets during India's triumphant 2011 World Cup campaign."
+            }),
+            makePlayer({
+                name: "Ravichandran Ashwin", role: "All-Rounder", legend: true, dob: "September 17, 1986",
+                birthplace: "Chennai, Tamil Nadu", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2010–2024", teams: "India, Tamil Nadu, Rajasthan Royals", matches: 287, runs: 4392, centuries: 6, hs: "124", wickets: 765,
+                honors: "537 Test Wickets, 2011 ODI WC & 2013 Champions Trophy Winner, 11 Player-of-Series Awards",
+                bio1: "A cerebral off-spinner and seasoned lower-order batter, R. Ashwin became one of Test cricket's sharpest tactical bowlers with variations like the carrom ball and drift.",
+                bio2: "He amassed 537 Test wickets, 156 ODI wickets, 72 T20I wickets, and six Test centuries while forming a dominant spin partnership in India and overseas."
+            }),
+            makePlayer({
+                name: "Ravindra Jadeja", role: "All-Rounder", legend: true, dob: "December 6, 1988",
+                birthplace: "Navagam Ghed, Gujarat", batting: "Left-hand bat", bowling: "Slow left-arm orthodox",
+                span: "2009–Present", teams: "India, Saurashtra, Chennai Super Kings", matches: 349, runs: 6850, centuries: 4, hs: "175*", wickets: 589,
+                honors: "2013 Champions Trophy & 2024 T20 World Cup Winner, Multiple Test Centuries & 5-Wicket Hauls",
+                bio1: "A three-dimensional all-rounder, Ravindra Jadeja combines pinpoint left-arm spin, resolute lower-order batting, and electric fielding.",
+                bio2: "He has crossed 3,000+ Test runs and 300+ Test wickets while delivering pivotal white-ball spells, including in India's 2024 T20 World Cup victory."
+            }),
+            makePlayer({
+                name: "Hardik Pandya", role: "All-Rounder", legend: false, dob: "October 11, 1993",
+                birthplace: "Surat, Gujarat", batting: "Right-hand bat", bowling: "Right-arm fast-medium",
+                span: "2016–Present", teams: "India, Baroda, Mumbai Indians", matches: 220, runs: 4169, centuries: 1, hs: "108", wickets: 201,
+                honors: "2024 T20 World Cup Winner & Final Match-Winner, IPL Champion",
+                bio1: "Hardik Pandya provides India with explosive late-innings hitting and brisk seam bowling that balances team combinations across formats.",
+                bio2: "He played a defining role in India's 2024 T20 World Cup triumph with key wickets in the final over alongside powerful all-round displays."
+            }),
+            makePlayer({
+                name: "Jasprit Bumrah", role: "Bowler", legend: true, dob: "December 6, 1993",
+                birthplace: "Ahmedabad, Gujarat", batting: "Right-hand bat", bowling: "Right-arm fast",
+                span: "2016–Present", teams: "India, Gujarat, Mumbai Indians", matches: 201, runs: 409, centuries: 0, hs: "34*", wickets: 428,
+                honors: "2024 T20 World Cup Player of the Tournament, Sub-20 Test Bowling Average",
+                bio1: "With an unorthodox release, sharp seam movement, and pinpoint yorkers, Jasprit Bumrah is one of modern cricket's most lethal fast bowlers.",
+                bio2: "He has torn through top orders in Australia, England, South Africa, and India while earning Player of the Tournament honors at the 2024 T20 World Cup."
+            }),
+
+            // 16–25: Women's Cricket Icons & Stars
+            makePlayer({
+                name: "Mithali Raj", role: "Batter", legend: true, women: true, dob: "December 3, 1982",
+                birthplace: "Jodhpur, Rajasthan", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "1999–2022", teams: "India Women, Railways", matches: 333, runs: 10868, centuries: 27, hs: "214", wickets: 8,
+                honors: "Leading Run-Scorer in Women's ODI Cricket (7,805 Runs), Padma Shri & Khel Ratna",
+                bio1: "Mithali Raj served as the cornerstone of Indian women's cricket for over two decades, leading India to two ODI World Cup finals in 2005 and 2017.",
+                bio2: "She finished as women's ODI cricket's highest run-scorer with 7,805 runs, scored a Test double century (214 vs England), and retired with 10,868 international runs."
+            }),
+            makePlayer({
+                name: "Jhulan Goswami", role: "Bowler", legend: true, women: true, dob: "November 25, 1982",
+                birthplace: "Nadia, West Bengal", batting: "Right-hand bat", bowling: "Right-arm medium-fast",
+                span: "2002–2022", teams: "India Women, Bengal", matches: 284, runs: 1995, centuries: 0, hs: "51", wickets: 355,
+                honors: "Leading Wicket-Taker in Women's ODI History (255 Wickets), Padma Shri",
+                bio1: "Hailing from Chakdaha in Nadia, West Bengal, Jhulan Goswami inspired generations of Indian fast bowlers with her rhythm, seam movement, and longevity.",
+                bio2: "She retired with 255 women's ODI wickets—the highest in the format's history—and 355 wickets across Tests, ODIs, and T20Is."
+            }),
+            makePlayer({
+                name: "Harmanpreet Kaur", role: "All-Rounder", legend: true, women: true, dob: "March 8, 1989",
+                birthplace: "Moga, Punjab", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2009–Present", teams: "India Women, Punjab, Mumbai Indians Women", matches: 330, runs: 7540, centuries: 8, hs: "171*", wickets: 75,
+                honors: "171* in 2017 ODI World Cup Semi-Final, First Indian T20I Century, WPL Winner",
+                bio1: "Harmanpreet Kaur is renowned for fearless power-hitting and resolute leadership that propelled Indian women's cricket into a new era of visibility.",
+                bio2: "Her unbeaten 171 against Australia in the 2017 World Cup semi-final remains one of the most celebrated innings in women's cricket history."
+            }),
+            makePlayer({
+                name: "Smriti Mandhana", role: "Batter", legend: false, women: true, dob: "July 18, 1996",
+                birthplace: "Mumbai, Maharashtra", batting: "Left-hand bat", bowling: "Right-arm medium",
+                span: "2013–Present", teams: "India Women, Maharashtra, Royal Challengers Bengaluru Women", matches: 256, runs: 8250, centuries: 14, hs: "149", wickets: 1,
+                honors: "ICC Women's Cricketer of the Year, WPL Champion",
+                bio1: "An elegant left-handed opener, Smriti Mandhana sets the tone early with crisp timing through the covers and confident scoring in powerplays.",
+                bio2: "She has amassed thousands of runs across ODIs, T20Is, and Tests while winning multiple international player honors and a WPL title."
+            }),
+            makePlayer({
+                name: "Shafali Verma", role: "Batter", legend: false, women: true, dob: "January 28, 2004",
+                birthplace: "Rohtak, Haryana", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2019–Present", teams: "India Women, Haryana, Delhi Capitals Women", matches: 122, runs: 3120, centuries: 2, hs: "205", wickets: 11,
+                honors: "Fastest Test Double Century in Women's Cricket (205 off 194 balls)",
+                bio1: "Shafali Verma burst onto the international stage with explosive intent at the top of the order, dismantling bowling attacks in T20Is and Tests alike.",
+                bio2: "She struck the fastest double century in women's Test cricket (205 against South Africa in Chennai) and captained India to U19 World Cup glory."
+            }),
+            makePlayer({
+                name: "Deepti Sharma", role: "All-Rounder", legend: false, women: true, dob: "August 24, 1997",
+                birthplace: "Saharanpur, Uttar Pradesh", batting: "Left-hand bat", bowling: "Right-arm offbreak",
+                span: "2014–Present", teams: "India Women, Uttar Pradesh, UP Warriorz", matches: 234, runs: 3560, centuries: 1, hs: "188", wickets: 280,
+                honors: "Highest Individual ODI Score by an Indian Woman (188), 250+ International Wickets",
+                bio1: "A dependable left-handed batter and economical off-spinner, Deepti Sharma is a pillar of India's middle order and bowling attack.",
+                bio2: "She holds India's highest women's ODI score (188) and ranks among the top wicket-takers in Indian women's cricket history."
+            }),
+            makePlayer({
+                name: "Jemimah Rodrigues", role: "Batter", legend: false, women: true, dob: "September 5, 2000",
+                birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2018–Present", teams: "India Women, Mumbai, Delhi Capitals Women", matches: 148, runs: 3290, centuries: 1, hs: "127*", wickets: 5,
+                honors: "Asian Games Gold Medalist, Match-Winning T20I & ODI Innings",
+                bio1: "Energetic, inventive, and composed under pressure, Jemimah Rodrigues provides fluent stroke-play and sharp fielding for India.",
+                bio2: "She has anchored high-stakes chases in international cricket and contributed heavily in global tournaments and franchise leagues."
+            }),
+            makePlayer({
+                name: "Richa Ghosh", role: "Wicketkeeper", legend: false, women: true, dob: "September 28, 2003",
+                birthplace: "Siliguri, West Bengal", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "2020–Present", teams: "India Women, Bengal, Royal Challengers Bengaluru Women", matches: 98, runs: 1580, centuries: 0, hs: "59*", wickets: 0,
+                honors: "WPL Champion, High-Strike-Rate Finisher in T20Is",
+                bio1: "Emerging from Siliguri in West Bengal, Richa Ghosh has established herself as one of Indian women's cricket's premier lower-order finishers.",
+                bio2: "Her clean ball-striking down the order and agile wicketkeeping have given India vital late-innings momentum."
+            }),
+            makePlayer({
+                name: "Poonam Yadav", role: "Bowler", legend: false, women: true, dob: "August 24, 1991",
+                birthplace: "Agra, Uttar Pradesh", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "2013–2022", teams: "India Women, Railways", matches: 130, runs: 195, centuries: 0, hs: "17*", wickets: 178,
+                honors: "2017 ODI World Cup Finalist, 98 T20I Wickets",
+                bio1: "Flighting the ball cleverly and varying her pace, Poonam Yadav was India's go-to leg-spinner for nearly a decade in white-ball cricket.",
+                bio2: "She took 98 T20I wickets and 80 ODI wickets, playing a starring role in India's march to the 2017 World Cup final."
+            }),
+            makePlayer({
+                name: "Diana Edulji", role: "Bowler", legend: true, women: true, dob: "January 26, 1956",
+                birthplace: "Mumbai, Maharashtra", batting: "Left-hand bat", bowling: "Slow left-arm orthodox",
+                span: "1976–1993", teams: "India Women, Railways", matches: 54, runs: 542, centuries: 0, hs: "43", wickets: 109,
+                honors: "Former India Women Captain, Padma Shri, ICC Hall of Fame",
+                bio1: "A pioneering left-arm spinner and former India captain, Diana Edulji helped build the foundation of women's cricket in India during its formative decades.",
+                bio2: "She took 63 Test wickets and 46 ODI wickets across an influential career that earned her induction into the ICC Hall of Fame."
+            }),
+
+            // 26–60: Modern Stars & Key Indian Internationals
+            makePlayer({
+                name: "Shikhar Dhawan", role: "Batter", legend: false, dob: "December 5, 1985",
+                birthplace: "New Delhi, Delhi", batting: "Left-hand bat", bowling: "Right-arm offbreak",
+                span: "2010–2022", teams: "India, Delhi, Delhi Capitals", matches: 269, runs: 10867, centuries: 24, hs: "190", wickets: 0,
+                honors: "2013 Champions Trophy Player of the Tournament, 6,793 ODI Runs",
+                bio1: "Known as 'Gabbar', Shikhar Dhawan was an explosive left-handed opener who excelled in ICC tournaments and formed a prolific ODI opening pair with Rohit Sharma.",
+                bio2: "He scored 6,793 ODI runs with 17 centuries and blazed a debut Test century off 85 balls against Australia at Mohali."
+            }),
+            makePlayer({
+                name: "Suresh Raina", role: "All-Rounder", legend: false, dob: "November 27, 1986",
+                birthplace: "Muradnagar, Uttar Pradesh", batting: "Left-hand bat", bowling: "Right-arm offbreak",
+                span: "2005–2018", teams: "India, Uttar Pradesh, Chennai Super Kings", matches: 322, runs: 7988, centuries: 6, hs: "129*", wickets: 62,
+                honors: "2011 ODI World Cup Winner, First Indian Batter with Centuries in All 3 Formats",
+                bio1: "A brisk left-handed middle-order batter, part-time off-spinner, and electric slip/infield catcher, Suresh Raina thrived in high-pressure knockouts.",
+                bio2: "He became the first Indian player to score international centuries across Tests, ODIs, and T20Is and was vital to India's 2011 World Cup win."
+            }),
+            makePlayer({
+                name: "Harbhajan Singh", role: "Bowler", legend: true, dob: "July 3, 1980",
+                birthplace: "Jalandhar, Punjab", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "1998–2016", teams: "India, Punjab, Mumbai Indians", matches: 367, runs: 3569, centuries: 2, hs: "115", wickets: 711,
+                honors: "First Indian Test Hat-Trick (2001), 417 Test Wickets, 2007 T20 WC & 2011 ODI WC Winner",
+                bio1: "The 'Turbanator' charged in with fiery passion and sharp spin, claiming 32 wickets in three Tests during the iconic 2001 border-gavaskar series against Australia.",
+                bio2: "He ended with 417 Test wickets, 269 ODI wickets, and 25 T20I wickets alongside two valuable Test centuries."
+            }),
+            makePlayer({
+                name: "Zaheer Khan", role: "Bowler", legend: true, dob: "October 7, 1978",
+                birthplace: "Shrirampur, Maharashtra", batting: "Right-hand bat", bowling: "Left-arm fast-medium",
+                span: "2000–2014", teams: "India, Mumbai, Mumbai Indians", matches: 309, runs: 2021, centuries: 0, hs: "75", wickets: 610,
+                honors: "2011 World Cup Joint-Leading Wicket-Taker (21 Wickets), 311 Test Wickets",
+                bio1: "Zaheer Khan mastered reverse swing, cross-seam deliveries, and old-ball craft to become India's premier left-arm fast bowler of his era.",
+                bio2: "He captured 311 Test wickets and 282 ODI wickets, spearheading India's bowling attack to the 2011 World Cup title."
+            }),
+            makePlayer({
+                name: "Gautam Gambhir", role: "Batter", legend: false, dob: "October 14, 1981",
+                birthplace: "New Delhi, Delhi", batting: "Left-hand bat", bowling: "Right-arm legbreak",
+                span: "2003–2016", teams: "India, Delhi, Kolkata Knight Riders", matches: 242, runs: 10324, centuries: 20, hs: "206", wickets: 0,
+                honors: "Top Scorer in 2007 T20 WC Final & 2011 ODI WC Final, Two-Time IPL Winning Captain",
+                bio1: "A gritty left-handed opener and resolute accumulator, Gautam Gambhir repeatedly rose to the occasion in major finals and grueling Test saves.",
+                bio2: "He struck match-defining knocks in both the 2007 T20 World Cup final (75) and 2011 ODI World Cup final (97), finishing with over 10,000 international runs."
+            }),
+            makePlayer({
+                name: "VVS Laxman", role: "Batter", legend: true, dob: "November 1, 1974",
+                birthplace: "Hyderabad, Telangana", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "1996–2012", teams: "India, Hyderabad, Deccan Chargers", matches: 220, runs: 11119, centuries: 23, hs: "281", wickets: 0,
+                honors: "281 vs Australia at Eden Gardens (2001), 8,781 Test Runs",
+                bio1: "Possessing supple wrists and uncanny poise against top-class bowling, VVS Laxman specialized in rescuing India from precarious Test situations.",
+                bio2: "His legendary 281 at Kolkata in 2001 turned an impossible follow-on into a historic Test triumph, anchoring a career of 8,781 Test runs."
+            }),
+            makePlayer({
+                name: "Ajinkya Rahane", role: "Batter", legend: false, dob: "June 6, 1988",
+                birthplace: "Ashwi KD, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "2011–2023", teams: "India, Mumbai, Rajasthan Royals", matches: 195, runs: 8089, centuries: 15, hs: "188", wickets: 0,
+                honors: "2020–21 Melbourne Test Century & Series-Win Captaincy in Australia",
+                bio1: "A compact, classical middle-order batter, Ajinkya Rahane excelled in challenging overseas Test conditions across England, South Africa, New Zealand, and Australia.",
+                bio2: "He scored 5,077 Test runs with 12 centuries and captained India to a famous comeback Test win at Melbourne in 2020."
+            }),
+            makePlayer({
+                name: "Cheteshwar Pujara", role: "Batter", legend: false, dob: "January 25, 1988",
+                birthplace: "Rajkot, Gujarat", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "2010–2023", teams: "India, Saurashtra", matches: 108, runs: 7244, centuries: 19, hs: "206*", wickets: 0,
+                honors: "7,195 Test Runs, 2018–19 Australia Series (521 Runs)",
+                bio1: "An old-school Test specialist from Rajkot, Cheteshwar Pujara absorbed thousands of deliveries to tire opposing fast bowlers and lay foundations for India's wins.",
+                bio2: "He scored 7,195 Test runs with 19 centuries and three double hundreds, playing a central role in India's back-to-back Test series wins in Australia."
+            }),
+            makePlayer({
+                name: "Bhuvneshwar Kumar", role: "Bowler", legend: false, dob: "February 5, 1990",
+                birthplace: "Meerut, Uttar Pradesh", batting: "Right-hand bat", bowling: "Right-arm medium-fast",
+                span: "2012–2022", teams: "India, Uttar Pradesh, Sunrisers Hyderabad", matches: 223, runs: 864, centuries: 0, hs: "63*", wickets: 294,
+                honors: "2013 Champions Trophy Winner, Early New-Ball Swing Specialist",
+                bio1: "Moving the new ball both ways with control and discipline, Bhuvneshwar Kumar became a lethal powerplay and death-overs bowler for India.",
+                bio2: "He claimed 63 Test wickets, 141 ODI wickets, and 90 T20I wickets while contributing handy lower-order runs."
+            }),
+            makePlayer({
+                name: "Mohammed Shami", role: "Bowler", legend: false, dob: "September 3, 1990",
+                birthplace: "Amroha, Uttar Pradesh", batting: "Right-hand bat", bowling: "Right-arm fast",
+                span: "2013–Present", teams: "India, Bengal, Gujarat Titans", matches: 197, runs: 820, centuries: 0, hs: "56*", wickets: 448,
+                honors: "24 Wickets in 2023 ODI World Cup (7/57 vs NZ), 200+ Test Wickets",
+                bio1: "With one of cricket's most upright seam positions, Mohammed Shami extracts late movement off the pitch to rattle batters in Tests and ODIs alike.",
+                bio2: "He took 24 wickets in just seven matches at the 2023 ODI World Cup—including 7/57 against New Zealand—and has surpassed 440 international wickets."
+            }),
+            makePlayer({
+                name: "Kuldeep Yadav", role: "Bowler", legend: false, dob: "December 14, 1994",
+                birthplace: "Kanpur, Uttar Pradesh", batting: "Left-hand bat", bowling: "Slow left-arm wrist-spin",
+                span: "2017–Present", teams: "India, Uttar Pradesh, Delhi Capitals", matches: 162, runs: 320, centuries: 0, hs: "40", wickets: 302,
+                honors: "Two ODI Hat-Tricks, 2024 T20 World Cup Winner, 300+ International Wickets",
+                bio1: "A rare left-arm chinaman bowler, Kuldeep Yadav deceives batters with flight, dip, and sharp turn across white-ball and Test cricket.",
+                bio2: "He has crossed 300 international wickets with two ODI hat-tricks and formed a key spin threat in India's 2024 T20 World Cup triumph."
+            }),
+            makePlayer({
+                name: "Yuzvendra Chahal", role: "Bowler", legend: false, dob: "July 23, 1990",
+                birthplace: "Jind, Haryana", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "2016–2023", teams: "India, Haryana, Rajasthan Royals", matches: 152, runs: 88, centuries: 0, hs: "18*", wickets: 217,
+                honors: "Leading Indian T20I Wicket-Taker at Retirement (96 Wickets), 121 ODI Wickets",
+                bio1: "A fearless leg-spinner who invites batters to hit down the ground, Yuzvendra Chahal became a mainstay of India's white-ball spin attack.",
+                bio2: "He took 121 ODI wickets and 96 T20I wickets, including a six-wicket haul in Australia."
+            }),
+            makePlayer({
+                name: "Suryakumar Yadav", role: "Batter", legend: false, dob: "September 14, 1990",
+                birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2021–Present", teams: "India, Mumbai, Mumbai Indians", matches: 121, runs: 3350, centuries: 4, hs: "117", wickets: 0,
+                honors: "2024 T20 World Cup Winner, Four T20I Centuries, World #1 T20I Batter",
+                bio1: "Renowned for 360-degree innovation and rapid scoring from ball one, Suryakumar Yadav redefined middle-order T20I batting for India.",
+                bio2: "He notched four T20I centuries at a strike rate above 165 and played an unforgettable boundary-line catch in the 2024 T20 World Cup final."
+            }),
+            makePlayer({
+                name: "Rishabh Pant", role: "Wicketkeeper", legend: false, dob: "October 4, 1997",
+                birthplace: "Roorkee, Uttarakhand", batting: "Left-hand bat", bowling: "None",
+                span: "2017–Present", teams: "India, Delhi, Lucknow Super Giants", matches: 155, runs: 4450, centuries: 7, hs: "159*", wickets: 0,
+                honors: "2024 T20 World Cup Winner, Match-Winning 89* at The Gabba (2021)",
+                bio1: "An audacious left-handed wicketkeeper-batter, Rishabh Pant turns defensive Test bowling attacks upside down with counter-attacking strokes.",
+                bio2: "His unbeaten 89 at Brisbane sealed India's historic 2021 series win in Australia, and he returned from a life-threatening accident to win the 2024 T20 World Cup."
+            }),
+            makePlayer({
+                name: "KL Rahul", role: "Wicketkeeper", legend: false, dob: "April 18, 1992",
+                birthplace: "Bengaluru, Karnataka", batting: "Right-hand bat", bowling: "None",
+                span: "2014–Present", teams: "India, Karnataka, Delhi Capitals", matches: 168, runs: 6950, centuries: 16, hs: "199", wickets: 0,
+                honors: "Centuries in Tests, ODIs & T20Is, 2023 ODI World Cup Runner-Up",
+                bio1: "A stylish and adaptable batter from Bengaluru, KL Rahul has opened in Tests and anchored the middle order in ODIs while keeping wickets.",
+                bio2: "He has scored centuries across all three international formats and produced pivotal knocks in South Africa, England, and the 2023 ODI World Cup."
+            }),
+            makePlayer({
+                name: "Shubman Gill", role: "Batter", legend: false, dob: "September 8, 1999",
+                birthplace: "Fazilka, Punjab", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2019–Present", teams: "India, Punjab, Gujarat Titans", matches: 105, runs: 4680, centuries: 12, hs: "208", wickets: 0,
+                honors: "Youngest ODI Double Centurion (208 vs NZ), 2023 ODI World Cup Finalist",
+                bio1: "Combining crisp timing with classical poise, Shubman Gill emerged as a premier top-order batter for India across all formats.",
+                bio2: "He became the youngest batter to score an ODI double century (208 against New Zealand) and has piled up prolific runs at home and abroad."
+            }),
+            makePlayer({
+                name: "Ishan Kishan", role: "Wicketkeeper", legend: false, dob: "July 18, 1998",
+                birthplace: "Patna, Bihar", batting: "Left-hand bat", bowling: "None",
+                span: "2021–Present", teams: "India, Jharkhand", matches: 63, runs: 1580, centuries: 1, hs: "210", wickets: 0,
+                honors: "Fastest ODI Double Century (126 Balls vs Bangladesh, 2022)",
+                bio1: "An aggressive left-handed wicketkeeper-batter, Ishan Kishan brings rapid tempo and fearless stroke-play to white-ball lineups.",
+                bio2: "He hammered the fastest ODI double century in 126 deliveries—a blazing 210 against Bangladesh in Chattogram."
+            }),
+            makePlayer({
+                name: "Sanju Samson", role: "Wicketkeeper", legend: false, dob: "November 11, 1994",
+                birthplace: "Pulluvila, Kerala", batting: "Right-hand bat", bowling: "None",
+                span: "2015–Present", teams: "India, Kerala, Rajasthan Royals", matches: 56, runs: 1210, centuries: 4, hs: "111", wickets: 0,
+                honors: "Multiple T20I & ODI Centuries, IPL Captaincy Experience",
+                bio1: "Known for effortless six-hitting and clean ball-striking, Sanju Samson has delivered memorable international and IPL innings.",
+                bio2: "He notched a maiden ODI century in South Africa and followed up with explosive T20I centuries for India."
+            }),
+            makePlayer({
+                name: "Axar Patel", role: "All-Rounder", legend: false, dob: "January 20, 1994",
+                birthplace: "Nadiad, Gujarat", batting: "Left-hand bat", bowling: "Slow left-arm orthodox",
+                span: "2014–Present", teams: "India, Gujarat, Delhi Capitals", matches: 154, runs: 2240, centuries: 0, hs: "84", wickets: 168,
+                honors: "2024 T20 World Cup Winner, Crucial 47 in 2024 T20 WC Final",
+                bio1: "A crafty left-arm orthodox spinner and clean-hitting left-hander, Axar Patel has grown into an indispensable white-ball and Test all-rounder.",
+                bio2: "His counter-attacking 47 in the 2024 T20 World Cup final swung momentum back toward India alongside tight spin spells."
+            }),
+            makePlayer({
+                name: "Washington Sundar", role: "All-Rounder", legend: false, dob: "October 5, 1999",
+                birthplace: "Chennai, Tamil Nadu", batting: "Left-hand bat", bowling: "Right-arm offbreak",
+                span: "2017–Present", teams: "India, Tamil Nadu, Gujarat Titans", matches: 86, runs: 1120, centuries: 0, hs: "96*", wickets: 78,
+                honors: "Debut Test Series Heroics in Australia (2020–21), Economical Spinner",
+                bio1: "A disciplined off-spinner and composed left-handed batter from Chennai, Washington Sundar excels in powerplays and gritty lower-order stands.",
+                bio2: "He made an unforgettable Test impact at The Gabba in 2021 with both bat and ball and has continued to shine across formats."
+            }),
+
+            // 46–75: Pace, Spin, Domestic Pillars & Emerging Indian Stars
+            makePlayer({
+                name: "Mohammed Siraj", role: "Bowler", legend: false, dob: "March 13, 1994",
+                birthplace: "Hyderabad, Telangana", batting: "Right-hand bat", bowling: "Right-arm fast",
+                span: "2017–Present", teams: "India, Hyderabad, Gujarat Titans", matches: 108, runs: 210, centuries: 0, hs: "16*", wickets: 192,
+                honors: "2023 Asia Cup Final 6/21, 2020–21 Australia Series Breakthrough",
+                bio1: "Charging in with relentless energy and steep bounce, Mohammed Siraj has become a fiery spearhead of India's pace attack.",
+                bio2: "He produced a spellbinding 6/21 in the 2023 Asia Cup final and consistently attacks top-order batters in Tests and ODIs."
+            }),
+            makePlayer({
+                name: "Arshdeep Singh", role: "Bowler", legend: false, dob: "February 5, 1999",
+                birthplace: "Guna, Madhya Pradesh", batting: "Left-hand bat", bowling: "Left-arm medium-fast",
+                span: "2022–Present", teams: "India, Punjab, Punjab Kings", matches: 74, runs: 45, centuries: 0, hs: "12*", wickets: 112,
+                honors: "2024 T20 World Cup Joint-Leading Wicket-Taker (17 Wickets)",
+                bio1: "A left-arm seamer with sharp new-ball swing and deceptive death-over yorkers, Arshdeep Singh quickly became India's premier T20I wicket-taker.",
+                bio2: "He finished as joint-highest wicket-taker at the 2024 T20 World Cup with 17 wickets in eight matches."
+            }),
+            makePlayer({
+                name: "Tilak Varma", role: "Batter", legend: false, dob: "November 8, 2002",
+                birthplace: "Hyderabad, Telangana", batting: "Left-hand bat", bowling: "Right-arm offbreak",
+                span: "2023–Present", teams: "India, Hyderabad, Mumbai Indians", matches: 35, runs: 960, centuries: 2, hs: "120*", wickets: 0,
+                honors: "Back-to-Back T20I Centuries in South Africa (2024)",
+                bio1: "A composed yet attacking left-handed batter from Hyderabad, Tilak Varma brings maturity and clean stroke-play to India's middle order.",
+                bio2: "He struck consecutive T20I centuries in South Africa in 2024, underscoring his rise in international cricket."
+            }),
+            makePlayer({
+                name: "Rinku Singh", role: "Batter", legend: false, dob: "October 12, 1997",
+                birthplace: "Aligarh, Uttar Pradesh", batting: "Left-hand bat", bowling: "Right-arm offbreak",
+                span: "2023–Present", teams: "India, Uttar Pradesh, Kolkata Knight Riders", matches: 38, runs: 690, centuries: 0, hs: "69*", wickets: 1,
+                honors: "Five Sixes in a Final Over Finish, IPL Champion",
+                bio1: "Rising from humble beginnings in Aligarh, Rinku Singh earned fame for ice-cool death-over finishing and fearless six-hitting.",
+                bio2: "He has delivered composed match-finishing innings for India in T20Is and lifted the IPL trophy with Kolkata."
+            }),
+            makePlayer({
+                name: "Yashasvi Jaiswal", role: "Batter", legend: false, dob: "December 28, 2001",
+                birthplace: "Suriyawan, Uttar Pradesh", batting: "Left-hand bat", bowling: "Right-arm legbreak",
+                span: "2023–Present", teams: "India, Mumbai, Rajasthan Royals", matches: 48, runs: 2340, centuries: 5, hs: "214*", wickets: 0,
+                honors: "712 Runs in 5 Tests vs England (2024), Two Test Double Centuries",
+                bio1: "An attacking left-handed opener with crisp drives and bold cut shots, Yashasvi Jaiswal has made a rapid impact in Test and T20I cricket.",
+                bio2: "He piled up 712 runs against England in 2024—including consecutive Test double centuries—and featured in India's 2024 T20 World Cup squad."
+            }),
+            makePlayer({
+                name: "Ruturaj Gaikwad", role: "Batter", legend: false, dob: "January 31, 1997",
+                birthplace: "Pune, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2021–Present", teams: "India, Maharashtra, Chennai Super Kings", matches: 35, runs: 910, centuries: 1, hs: "123*", wickets: 0,
+                honors: "2022 Asian Games Gold Medal Captain, IPL Orange Cap Winner",
+                bio1: "An elegant right-handed top-order batter from Pune, Ruturaj Gaikwad pairs classical timing with steady pace building.",
+                bio2: "He captained India to gold at the 2022 Asian Games, scored an ODI century in South Africa, and won the IPL Orange Cap."
+            }),
+            makePlayer({
+                name: "Prasidh Krishna", role: "Bowler", legend: false, dob: "February 19, 1996",
+                birthplace: "Bengaluru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm fast-medium",
+                span: "2021–Present", teams: "India, Karnataka, Gujarat Titans", matches: 26, runs: 22, centuries: 0, hs: "11*", wickets: 39,
+                honors: "ODI Debut 4/12 vs England (2021), High-Bounce Seam Bowler",
+                bio1: "Extracting steep bounce from hard lengths, Prasidh Krishna offers India a tall seam option across red-ball and white-ball formats.",
+                bio2: "He announced himself on ODI debut with 4/12 against England and has represented India in Tests, ODIs, and T20Is."
+            }),
+            makePlayer({
+                name: "Shardul Thakur", role: "All-Rounder", legend: false, dob: "October 16, 1991",
+                birthplace: "Palghar, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm medium-fast",
+                span: "2017–Present", teams: "India, Mumbai, Lucknow Super Giants", matches: 90, runs: 860, centuries: 0, hs: "67", wickets: 118,
+                honors: "Golden Arm Breakthroughs in Australia & England, 7/90 in Johannesburg",
+                bio1: "Known as India's 'Lord' for timely partnerships and crucial wickets, Shardul Thakur brings energetic seam bowling and useful lower-order runs.",
+                bio2: "He claimed seven wickets in a Test innings at Johannesburg and delivered vital knocks at The Gabba and The Oval."
+            }),
+            makePlayer({
+                name: "Umesh Yadav", role: "Bowler", legend: false, dob: "October 25, 1987",
+                birthplace: "Nagpur, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm fast",
+                span: "2010–2023", teams: "India, Vidarbha, Gujarat Titans", matches: 141, runs: 545, centuries: 0, hs: "31", wickets: 288,
+                honors: "170 Test Wickets, 2015 ODI World Cup Semi-Finalist",
+                bio1: "Generating brisk pace from Nagpur, Umesh Yadav was a thrilling strike bowler who troubled batters in home and overseas Test conditions.",
+                bio2: "He finished with 170 Test wickets, 106 ODI wickets, and 12 T20I wickets across a long career."
+            }),
+            makePlayer({
+                name: "Ishant Sharma", role: "Bowler", legend: false, dob: "September 2, 1988",
+                birthplace: "New Delhi, Delhi", batting: "Right-hand bat", bowling: "Right-arm fast-medium",
+                span: "2007–2021", teams: "India, Delhi, Delhi Capitals", matches: 201, runs: 822, centuries: 0, hs: "57", wickets: 434,
+                honors: "311 Test Wickets, 100+ Test Matches, 2013 Champions Trophy Winner",
+                bio1: "Towering at over six feet, Ishant Sharma served as a workhorse of India's Test pace attack for over a decade.",
+                bio2: "He played 105 Tests and claimed 311 Test wickets, including memorable spells in Lord's, Adelaide, and the Caribbean."
+            }),
+            makePlayer({
+                name: "Amit Mishra", role: "Bowler", legend: false, dob: "November 24, 1982",
+                birthplace: "Delhi, Delhi", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "2003–2017", teams: "India, Haryana, Lucknow Super Giants", matches: 68, runs: 697, centuries: 0, hs: "84", wickets: 140,
+                honors: "76 Test Wickets, 64 ODI Wickets, IPL Hat-Trick Specialist",
+                bio1: "A classical leg-spinner with a deceptive googly and flight, Amit Mishra was a crafty wicket-taking option in Tests and ODIs.",
+                bio2: "He took 76 Test wickets, 64 ODI wickets, and notched a fighting 84 with the bat in England."
+            }),
+            makePlayer({
+                name: "Parthiv Patel", role: "Wicketkeeper", legend: false, dob: "March 9, 1985",
+                birthplace: "Ahmedabad, Gujarat", batting: "Left-hand bat", bowling: "None",
+                span: "2002–2018", teams: "India, Gujarat, Mumbai Indians", matches: 65, runs: 1636, centuries: 0, hs: "95", wickets: 0,
+                honors: "Youngest Test Wicketkeeper in History (17 Years 152 Days), Ranji Trophy Winner",
+                bio1: "Debuting in Test cricket at seventeen, Parthiv Patel went on to enjoy a lengthy domestic and international career with Gujarat and India.",
+                bio2: "He scored 934 Test runs and 702 ODI runs while later guiding Gujarat to a maiden Ranji Trophy title."
+            }),
+            makePlayer({
+                name: "Dinesh Karthik", role: "Wicketkeeper", legend: false, dob: "June 1, 1985",
+                birthplace: "Chennai, Tamil Nadu", batting: "Right-hand bat", bowling: "None",
+                span: "2004–2024", teams: "India, Tamil Nadu, Royal Challengers Bengaluru", matches: 180, runs: 2626, centuries: 0, hs: "94", wickets: 0,
+                honors: "2007 T20 World Cup Winner, 2018 Nidahas Trophy Final 29*(8)",
+                bio1: "A versatile wicketkeeper-batter from Chennai, Dinesh Karthik carved out a celebrated second wind as an innovative white-ball finisher.",
+                bio2: "His last-ball six in the 2018 Nidahas Trophy final remains iconic alongside his long service for India and in the IPL."
+            }),
+            makePlayer({
+                name: "Ajit Agarkar", role: "All-Rounder", legend: false, dob: "December 4, 1977",
+                birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm fast-medium",
+                span: "1998–2007", teams: "India, Mumbai, Delhi Capitals", matches: 220, runs: 1859, centuries: 1, hs: "109*", wickets: 349,
+                honors: "Fastest Indian ODI Fifty (21 Balls), 288 ODI Wickets, 2007 T20 WC Winner",
+                bio1: "Brisk, attacking, and full of spirit, Ajit Agarkar was one of India's fastest ODI wicket-takers and an energetic lower-order hitter.",
+                bio2: "He claimed 288 ODI wickets, scored a memorable Test century at Lord's (109*), and helped India win the inaugural 2007 T20 World Cup."
+            }),
+            makePlayer({
+                name: "Javagal Srinath", role: "Bowler", legend: true, dob: "August 31, 1969",
+                birthplace: "Mysuru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm fast",
+                span: "1991–2003", teams: "India, Karnataka", matches: 296, runs: 1893, centuries: 0, hs: "76", wickets: 551,
+                honors: "First Indian Pacer with 300+ ODI Wickets (315), 236 Test Wickets",
+                bio1: "The 'Mysore Express' spearheaded India's pace attack throughout the 1990s with genuine pace, bounce, and fiery competitiveness.",
+                bio2: "He became the first Indian fast bowler to reach 300 ODI wickets (finishing with 315) alongside 236 Test wickets."
+            }),
+            makePlayer({
+                name: "Venkatesh Prasad", role: "Bowler", legend: false, dob: "August 5, 1969",
+                birthplace: "Bengaluru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm medium-fast",
+                span: "1994–2001", teams: "India, Karnataka", matches: 207, runs: 312, centuries: 0, hs: "19", wickets: 292,
+                honors: "96 Test Wickets, 196 ODI Wickets, 5/27 vs Pakistan in 1999 World Cup",
+                bio1: "Partnering Javagal Srinath for Karnataka and India, Venkatesh Prasad relied on seam movement, slower balls, and relentless heart.",
+                bio2: "He took 292 international wickets, highlighted by a famous 5/27 against Pakistan at Manchester in the 1999 World Cup."
+            }),
+            makePlayer({
+                name: "Kedar Jadhav", role: "All-Rounder", legend: false, dob: "March 26, 1985",
+                birthplace: "Pune, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2014–2020", teams: "India, Maharashtra, Chennai Super Kings", matches: 82, runs: 1511, centuries: 2, hs: "120", wickets: 27,
+                honors: "Two ODI Centuries, Low-Trajectory Spin Breakthroughs",
+                bio1: "A dynamic middle-order batter and round-arm off-spinner from Pune, Kedar Jadhav produced brisk counter-attacks in ODI cricket.",
+                bio2: "He scored 1,389 ODI runs with two centuries and picked up 27 ODI wickets with his deceptive action."
+            }),
+            makePlayer({
+                name: "Hanuma Vihari", role: "Batter", legend: false, dob: "October 13, 1993",
+                birthplace: "Kakinada, Andhra Pradesh", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2018–2022", teams: "India, Andhra", matches: 16, runs: 839, centuries: 1, hs: "111", wickets: 5,
+                honors: "Gritty 23* in 161 Balls to Draw Sydney Test (2021)",
+                bio1: "A resilient middle-order batter and handy off-spinner, Hanuma Vihari earned acclaim for his grit in demanding Test conditions.",
+                bio2: "Playing with a hamstring injury in Sydney in 2021, he batted 161 balls for 23* to help India secure a famous Test draw."
+            }),
+            makePlayer({
+                name: "Wriddhiman Saha", role: "Wicketkeeper", legend: false, dob: "October 24, 1984",
+                birthplace: "Siliguri, West Bengal", batting: "Right-hand bat", bowling: "None",
+                span: "2010–2021", teams: "India, Bengal, Gujarat Titans", matches: 49, runs: 1394, centuries: 3, hs: "117", wickets: 0,
+                honors: "Three Test Centuries, Acrobatic Test Wicketkeeping",
+                bio1: "Widely praised for agile glovework standing up to spin and diving catches behind the stumps, Wriddhiman Saha was a stalwart Test keeper.",
+                bio2: "He scored 1,353 Test runs with three centuries and over a hundred Test dismissals."
+            }),
+            makePlayer({
+                name: "Prithvi Shaw", role: "Batter", legend: false, dob: "November 9, 1999",
+                birthplace: "Gaya, Bihar", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2018–2021", teams: "India, Mumbai, Delhi Capitals", matches: 12, runs: 528, centuries: 1, hs: "134", wickets: 0,
+                honors: "2018 U19 World Cup Captain, Test Debut Century vs West Indies",
+                bio1: "An attacking top-order stroke-maker who captained India to the 2018 Under-19 World Cup, Prithvi Shaw brings rapid scoring in powerplays.",
+                bio2: "He marked his Test debut in 2018 with a brisk century against the West Indies in Rajkot."
+            }),
+            makePlayer({
+                name: "Nitish Kumar Reddy", role: "All-Rounder", legend: false, dob: "May 26, 2003",
+                birthplace: "Visakhapatnam, Andhra Pradesh", batting: "Right-hand bat", bowling: "Right-arm medium-fast",
+                span: "2024–Present", teams: "India, Andhra, Sunrisers Hyderabad", matches: 10, runs: 380, centuries: 1, hs: "114", wickets: 8,
+                honors: "Maiden Test Century at Melbourne (114 vs Australia, 2024)",
+                bio1: "An emerging seam-bowling all-rounder from Visakhapatnam, Nitish Kumar Reddy impressed with composure under pressure and clean hitting.",
+                bio2: "He announced himself on the biggest Test stage with a defiant 114 at the MCG against Australia."
+            }),
+            makePlayer({
+                name: "Abhishek Sharma", role: "All-Rounder", legend: false, dob: "September 4, 2000",
+                birthplace: "Amritsar, Punjab", batting: "Left-hand bat", bowling: "Slow left-arm orthodox",
+                span: "2024–Present", teams: "India, Punjab, Sunrisers Hyderabad", matches: 18, runs: 530, centuries: 1, hs: "100", wickets: 4,
+                honors: "46-Ball Maiden T20I Century vs Zimbabwe (2024)",
+                bio1: "A fearless left-handed opener and left-arm spinner from Amritsar, Abhishek Sharma attacks bowlers early in T20 cricket.",
+                bio2: "He struck his maiden T20I century in just 46 deliveries against Zimbabwe in Harare."
+            }),
+            makePlayer({
+                name: "Riyan Parag", role: "All-Rounder", legend: false, dob: "November 10, 2001",
+                birthplace: "Guwahati, Assam", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "2024–Present", teams: "India, Assam, Rajasthan Royals", matches: 12, runs: 180, centuries: 0, hs: "58", wickets: 4,
+                honors: "First Cricketer from Assam to Play for India, High-Volume Domestic & IPL Runs",
+                bio1: "Hailing from Guwahati, Riyan Parag became the first cricketer from Assam to represent senior India across white-ball formats.",
+                bio2: "He contributes bold middle-order batting, leg-spin overs, and sharp catching."
+            }),
+            makePlayer({
+                name: "Harshit Rana", role: "Bowler", legend: false, dob: "December 22, 2001",
+                birthplace: "Delhi, Delhi", batting: "Right-hand bat", bowling: "Right-arm fast-medium",
+                span: "2024–Present", teams: "India, Delhi, Kolkata Knight Riders", matches: 8, runs: 35, centuries: 0, hs: "20*", wickets: 14,
+                honors: "IPL Champion, Multi-Format Fast-Bowling Debuts for India",
+                bio1: "A hit-the-deck fast-medium bowler from Delhi, Harshit Rana offers pace and bounce across formats.",
+                bio2: "After lifting the IPL trophy, he earned international call-ups across Tests, ODIs, and T20Is."
+            }),
+            makePlayer({
+                name: "Sarfaraz Khan", role: "Batter", legend: false, dob: "October 22, 1997",
+                birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "2024–Present", teams: "India, Mumbai, Delhi Capitals", matches: 6, runs: 371, centuries: 1, hs: "150", wickets: 0,
+                honors: "Rapid First-Class Run Machine, Maiden Test Century vs New Zealand (150)",
+                bio1: "Renowned for prodigious first-class run tallies and sweeping/pulling prowess, Sarfaraz Khan broke into the Indian Test side with immediate impact.",
+                bio2: "He scored back-to-back fifties on Test debut and hit a sparkling 150 against New Zealand at Bengaluru."
+            }),
+
+            // 76–100: More Indian Internationals, Domestic Greats & Women's Stars
+            makePlayer({
+                name: "Jaydev Unadkat", role: "Bowler", legend: false, dob: "October 18, 1991",
+                birthplace: "Porbandar, Gujarat", batting: "Right-hand bat", bowling: "Left-arm medium-fast",
+                span: "2010–2023", teams: "India, Saurashtra, Rajasthan Royals", matches: 19, runs: 95, centuries: 0, hs: "26*", wickets: 26,
+                honors: "Two-Time Ranji Trophy Winning Captain with Saurashtra",
+                bio1: "A left-arm seamer with crafty slower balls and angles, Jaydev Unadkat has been a major force in Indian domestic red-ball cricket.",
+                bio2: "He captained Saurashtra to Ranji Trophy titles and returned to Test cricket after more than a decade."
+            }),
+            makePlayer({
+                name: "Navdeep Saini", role: "Bowler", legend: false, dob: "November 23, 1992",
+                birthplace: "Karnal, Haryana", batting: "Right-hand bat", bowling: "Right-arm fast",
+                span: "2019–2021", teams: "India, Delhi, Rajasthan Royals", matches: 21, runs: 82, centuries: 0, hs: "24", wickets: 23,
+                honors: "Brisk Pace Debuts Across ODIs, T20Is & Tests",
+                bio1: "Generating lively pace and steep bouncers, Navdeep Saini made his international debut across all three formats between 2019 and 2021.",
+                bio2: "He delivered key spells in limited-overs series and contributed in the 2020–21 Brisbane Test."
+            }),
+            makePlayer({
+                name: "Deepak Chahar", role: "All-Rounder", legend: false, dob: "August 7, 1992",
+                birthplace: "Agra, Uttar Pradesh", batting: "Right-hand bat", bowling: "Right-arm medium-fast",
+                span: "2018–2023", teams: "India, Rajasthan, Mumbai Indians", matches: 40, runs: 315, centuries: 0, hs: "69*", wickets: 47,
+                honors: "Best T20I Bowling Figures by an Indian (6/7 vs Bangladesh, 2019)",
+                bio1: "A swing bowler who excels with the new ball in powerplays, Deepak Chahar also offers useful lower-order hitting.",
+                bio2: "He claimed a record 6/7 in T20Is against Bangladesh (including a hat-trick) and played a thrilling ODI knock in Sri Lanka."
+            }),
+            makePlayer({
+                name: "T Natarajan", role: "Bowler", legend: false, dob: "April 4, 1991",
+                birthplace: "Chinnappampatti, Tamil Nadu", batting: "Left-hand bat", bowling: "Left-arm medium-fast",
+                span: "2020–2021", teams: "India, Tamil Nadu, Sunrisers Hyderabad", matches: 7, runs: 3, centuries: 0, hs: "1*", wickets: 13,
+                honors: "All-Format Breakthrough in 2020–21 Australia Tour",
+                bio1: "Rising from tennis-ball and local cricket in Tamil Nadu to international representation, T Natarajan became famous for accurate death-over yorkers.",
+                bio2: "He debuted in ODIs, T20Is, and Tests on the same tour of Australia in 2020–21."
+            }),
+            makePlayer({
+                name: "Varun Chakravarthy", role: "Bowler", legend: false, dob: "August 29, 1991",
+                birthplace: "Bidar, Karnataka", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "2021–Present", teams: "India, Tamil Nadu, Kolkata Knight Riders", matches: 22, runs: 8, centuries: 0, hs: "2*", wickets: 33,
+                honors: "Five-Wicket T20I Haul in South Africa (5/17, 2024), IPL Winner",
+                bio1: "A mystery spinner with rapid variations and carrom/googly deception, Varun Chakravarthy became a major T20I wicket-taker.",
+                bio2: "He returned 5/17 in a T20I in South Africa and helped Kolkata clinch the IPL title."
+            }),
+            makePlayer({
+                name: "Ravi Bishnoi", role: "Bowler", legend: false, dob: "September 5, 2000",
+                birthplace: "Jodhpur, Rajasthan", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "2022–Present", teams: "India, Gujarat, Lucknow Super Giants", matches: 43, runs: 22, centuries: 0, hs: "8*", wickets: 62,
+                honors: "Ranked #1 T20I Bowler in ICC Rankings (2023)",
+                bio1: "Bowling flat, fast googlies and leg-breaks with sharp reflexes, Ravi Bishnoi rose quickly in T20 international cricket.",
+                bio2: "He climbed to the top of the ICC T20I bowling rankings in late 2023."
+            }),
+            makePlayer({
+                name: "Mukesh Kumar", role: "Bowler", legend: false, dob: "October 12, 1993",
+                birthplace: "Gopalganj, Bihar", batting: "Right-hand bat", bowling: "Right-arm medium-fast",
+                span: "2023–Present", teams: "India, Bengal, Delhi Capitals", matches: 12, runs: 14, centuries: 0, hs: "4*", wickets: 16,
+                honors: "All-Format International Debuts for India in 2023",
+                bio1: "A disciplined seam bowler from Bihar who plays domestic cricket for Bengal, Mukesh Kumar bowls consistent hard lengths.",
+                bio2: "He represented India across Tests, ODIs, and T20Is after strong Ranji Trophy seasons."
+            }),
+            makePlayer({
+                name: "Khaleel Ahmed", role: "Bowler", legend: false, dob: "December 5, 1997",
+                birthplace: "Tonk, Rajasthan", batting: "Right-hand bat", bowling: "Left-arm medium-fast",
+                span: "2018–Present", teams: "India, Rajasthan, Delhi Capitals", matches: 29, runs: 18, centuries: 0, hs: "5*", wickets: 33,
+                honors: "Left-Arm Seam Option in ODIs and T20Is",
+                bio1: "A left-arm medium-fast bowler from Rajasthan, Khaleel Ahmed generates swing and bounce with the new ball.",
+                bio2: "He has featured in multiple ODI and T20I squads for India."
+            }),
+            makePlayer({
+                name: "Vijay Shankar", role: "All-Rounder", legend: false, dob: "January 26, 1991",
+                birthplace: "Tirunelveli, Tamil Nadu", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "2018–2019", teams: "India, Tamil Nadu", matches: 21, runs: 223, centuries: 0, hs: "54", wickets: 5,
+                honors: "2019 ODI World Cup Squad Member",
+                bio1: "A steady right-handed middle-order batter and medium-pace bowler from Tamil Nadu, Vijay Shankar played for India in ODIs and T20Is.",
+                bio2: "He was part of India's 2019 Cricket World Cup squad in England."
+            }),
+            makePlayer({
+                name: "Ambati Rayudu", role: "Batter", legend: false, dob: "September 23, 1985",
+                birthplace: "Guntur, Andhra Pradesh", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2013–2019", teams: "India, Baroda, Chennai Super Kings", matches: 61, runs: 1736, centuries: 3, hs: "124*", wickets: 0,
+                honors: "1,694 ODI Runs, Multiple IPL Titles",
+                bio1: "A versatile right-handed batter from Andhra Pradesh who played domestic cricket for Baroda and Hyderabad, Ambati Rayudu was a reliable ODI middle-order option.",
+                bio2: "He scored three ODI centuries and won multiple IPL championships."
+            }),
+            makePlayer({
+                name: "Yusuf Pathan", role: "All-Rounder", legend: false, dob: "November 17, 1982",
+                birthplace: "Baroda, Gujarat", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2007–2012", teams: "India, Baroda, Kolkata Knight Riders", matches: 79, runs: 1047, centuries: 2, hs: "123*", wickets: 46,
+                honors: "2007 T20 World Cup & 2011 ODI World Cup Winner, Explosive Finisher",
+                bio1: "Known for towering sixes and rapid counter-attacks, Yusuf Pathan was a match-winner in limited-overs cricket and the IPL.",
+                bio2: "He won both the 2007 T20 World Cup and 2011 ODI World Cup with India."
+            }),
+            makePlayer({
+                name: "Irfan Pathan", role: "All-Rounder", legend: false, dob: "October 27, 1984",
+                birthplace: "Vadodara, Gujarat", batting: "Left-hand bat", bowling: "Left-arm fast-medium",
+                span: "2003–2012", teams: "India, Baroda", matches: 173, runs: 2821, centuries: 1, hs: "102", wickets: 301,
+                honors: "First-Over Test Hat-Trick vs Pakistan (2006), 2007 T20 WC Final Player of the Match",
+                bio1: "Swinging the ball prodigiously in both directions, Irfan Pathan became one of India's most exciting left-arm seam all-rounders.",
+                bio2: "He took a Test hat-trick in the opening over against Pakistan in Karachi, earned Player of the Match in the 2007 T20 World Cup final, and claimed 301 international wickets."
+            }),
+            makePlayer({
+                name: "Munaf Patel", role: "Bowler", legend: false, dob: "July 12, 1983",
+                birthplace: "Ikhar, Gujarat", batting: "Right-hand bat", bowling: "Right-arm fast-medium",
+                span: "2006–2011", teams: "India, Maharashtra, Mumbai Indians", matches: 86, runs: 158, centuries: 0, hs: "15*", wickets: 125,
+                honors: "2011 ODI World Cup Winner (11 Wickets in Tournament)",
+                bio1: "A tall fast-medium bowler from Gujarat with accurate lengths and seam control, Munaf Patel played key roles in India's ODI and Test attacks.",
+                bio2: "He finished as India's second-highest wicket-taker in the 2011 World Cup triumph."
+            }),
+            makePlayer({
+                name: "RP Singh", role: "Bowler", legend: false, dob: "December 6, 1985",
+                birthplace: "Raebareli, Uttar Pradesh", batting: "Left-hand bat", bowling: "Left-arm medium-fast",
+                span: "2005–2011", teams: "India, Uttar Pradesh", matches: 82, runs: 171, centuries: 0, hs: "30", wickets: 120,
+                honors: "2007 T20 World Cup Leading Indian Wicket-Taker (12 Wickets)",
+                bio1: "Swing-bowling effectively with the new ball, RP Singh was a standout performer in India's 2007 T20 World Cup victory.",
+                bio2: "He claimed 12 wickets in the 2007 T20 World Cup and took 4/59 in a memorable Test win at Perth in 2008."
+            }),
+            makePlayer({
+                name: "Murali Vijay", role: "Batter", legend: false, dob: "April 1, 1984",
+                birthplace: "Chennai, Tamil Nadu", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2008–2018", teams: "India, Tamil Nadu, Chennai Super Kings", matches: 78, runs: 4312, centuries: 12, hs: "167", wickets: 0,
+                honors: "3,982 Test Runs with 12 Centuries, Overseas Test Opener",
+                bio1: "Equipped with a calm leave and classical defense, Murali Vijay was a dependable Test opener for India across tough overseas tours.",
+                bio2: "He scored 12 Test centuries—including back-to-back tons in Australia in 2014–15—and racked up 3,982 Test runs."
+            }),
+            makePlayer({
+                name: "Pragyan Ojha", role: "Bowler", legend: false, dob: "September 5, 1986",
+                birthplace: "Bhubaneswar, Odisha", batting: "Left-hand bat", bowling: "Slow left-arm orthodox",
+                span: "2008–2013", teams: "India, Hyderabad, Mumbai Indians", matches: 42, runs: 89, centuries: 0, hs: "18*", wickets: 144,
+                honors: "113 Test Wickets, 2009 T20 World Cup Squad",
+                bio1: "A flighting left-arm orthodox spinner who represented Hyderabad domestically, Pragyan Ojha claimed over a hundred Test wickets.",
+                bio2: "He took 113 Test wickets and 21 ODI wickets during his international career."
+            }),
+            makePlayer({
+                name: "Piyush Chawla", role: "Bowler", legend: false, dob: "December 24, 1988",
+                birthplace: "Aligarh, Uttar Pradesh", batting: "Left-hand bat", bowling: "Right-arm legbreak",
+                span: "2006–2012", teams: "India, Uttar Pradesh, Mumbai Indians", matches: 35, runs: 138, centuries: 0, hs: "23", wickets: 43,
+                honors: "2007 T20 World Cup & 2011 ODI World Cup Winner",
+                bio1: "A brisk leg-spinner with a quick googly, Piyush Chawla debuted for India as a teenager and played in two World Cup-winning squads.",
+                bio2: "He was part of India's 2007 T20 World Cup and 2011 ODI World Cup winning campaigns."
+            }),
+            makePlayer({
+                name: "Stuart Binny", role: "All-Rounder", legend: false, dob: "June 3, 1984",
+                birthplace: "Bengaluru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "2014–2016", teams: "India, Karnataka, Rajasthan Royals", matches: 23, runs: 254, centuries: 0, hs: "78", wickets: 14,
+                honors: "Best ODI Bowling Figures by an Indian (6/4 vs Bangladesh, 2014)",
+                bio1: "A seam-bowling all-rounder from Karnataka, Stuart Binny delivered a sensational bowling spell in Dhaka in 2014.",
+                bio2: "His 6/4 against Bangladesh remains the most economical six-wicket haul in ODI history."
+            }),
+            makePlayer({
+                name: "Manish Pandey", role: "Batter", legend: false, dob: "September 10, 1989",
+                birthplace: "Nainital, Uttarakhand", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "2015–2021", teams: "India, Karnataka, Kolkata Knight Riders", matches: 68, runs: 1265, centuries: 1, hs: "104*", wickets: 0,
+                honors: "First Indian Century in IPL History (114* in 2009), ODI Century in Australia",
+                bio1: "An athletic right-handed batter and sharp outfielder from Karnataka, Manish Pandey made history early in the IPL and represented India in ODIs and T20Is.",
+                bio2: "He struck a memorable unbeaten ODI century in Sydney in 2016."
+            }),
+            makePlayer({
+                name: "Krunal Pandya", role: "All-Rounder", legend: false, dob: "March 24, 1991",
+                birthplace: "Ahmedabad, Gujarat", batting: "Left-hand bat", bowling: "Slow left-arm orthodox",
+                span: "2018–2021", teams: "India, Baroda, Royal Challengers Bengaluru", matches: 24, runs: 254, centuries: 0, hs: "35*", wickets: 20,
+                honors: "Fastest ODI Fifty on Debut (26 Balls vs England, 2021), Multiple IPL Titles",
+                bio1: "A tidy left-arm spinner and clean-hitting left-hander from Baroda, Krunal Pandya made a dramatic ODI debut in Pune.",
+                bio2: "He smashed the fastest fifty on ODI debut in 26 balls against England in 2021."
+            }),
+            makePlayer({
+                name: "Rahul Tewatia", role: "All-Rounder", legend: false, dob: "May 20, 1993",
+                birthplace: "Sihi, Haryana", batting: "Left-hand bat", bowling: "Right-arm legbreak",
+                span: "2022–Present", teams: "India, Haryana, Gujarat Titans", matches: 12, runs: 185, centuries: 0, hs: "42*", wickets: 9,
+                honors: "IPL Champion, Renowned White-Ball Finisher",
+                bio1: "A composed left-handed finisher and leg-spinner from Haryana, Rahul Tewatia is known for holding nerve in tight chases.",
+                bio2: "He lifted the IPL trophy with Gujarat and contributed across domestic white-ball cricket."
+            }),
+            makePlayer({
+                name: "Venkatesh Iyer", role: "All-Rounder", legend: false, dob: "December 25, 1994",
+                birthplace: "Indore, Madhya Pradesh", batting: "Left-hand bat", bowling: "Right-arm medium",
+                span: "2021–2022", teams: "India, Madhya Pradesh, Kolkata Knight Riders", matches: 11, runs: 153, centuries: 0, hs: "35*", wickets: 5,
+                honors: "IPL Champion, T20I & ODI All-Rounder",
+                bio1: "A tall left-handed batter and medium-pace bowler from Indore, Venkatesh Iyer rose through domestic cricket and the IPL to play for India.",
+                bio2: "He featured in both ODI and T20I squads for India and won the IPL title."
+            }),
+            makePlayer({
+                name: "Sai Sudharsan", role: "Batter", legend: false, dob: "October 15, 2001",
+                birthplace: "Chennai, Tamil Nadu", batting: "Left-hand bat", bowling: "Right-arm legbreak",
+                span: "2023–Present", teams: "India, Tamil Nadu, Gujarat Titans", matches: 6, runs: 155, centuries: 0, hs: "62*", wickets: 0,
+                honors: "Back-to-Back ODI Fifties on Debut in South Africa (2023)",
+                bio1: "A stylish left-handed top-order batter from Chennai, Sai Sudharsan combines poise with crisp timing.",
+                bio2: "He opened his ODI career with consecutive half-centuries in South Africa."
+            }),
+            makePlayer({
+                name: "Dhruv Jurel", role: "Wicketkeeper", legend: false, dob: "January 21, 2001",
+                birthplace: "Agra, Uttar Pradesh", batting: "Right-hand bat", bowling: "None",
+                span: "2024–Present", teams: "India, Uttar Pradesh, Rajasthan Royals", matches: 5, runs: 202, centuries: 0, hs: "90", wickets: 0,
+                honors: "Player of the Match 90 in Ranchi Test vs England (2024)",
+                bio1: "A calm and composed wicketkeeper-batter from Agra, Dhruv Jurel impressed immediately with his temperament in Test cricket.",
+                bio2: "His 90 in a tricky chase at Ranchi against England earned him Player of the Match honors."
+            }),
+            makePlayer({
+                name: "Rajat Patidar", role: "Batter", legend: false, dob: "June 1, 1993",
+                birthplace: "Indore, Madhya Pradesh", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2023–Present", teams: "India, Madhya Pradesh, Royal Challengers Bengaluru", matches: 4, runs: 86, centuries: 0, hs: "32", wickets: 0,
+                honors: "Ranji Trophy Winner with Madhya Pradesh, Test Debutant",
+                bio1: "A fluent right-handed middle-order batter from Indore, Rajat Patidar helped Madhya Pradesh win its maiden Ranji Trophy.",
+                bio2: "He earned his India Test cap in 2024 after prolific domestic and knockout runs."
+            }),
+            makePlayer({
+                name: "Rajeshwari Gayakwad", role: "Bowler", legend: false, women: true, dob: "June 1, 1991",
+                birthplace: "Vijayapura, Karnataka", batting: "Right-hand bat", bowling: "Slow left-arm orthodox",
+                span: "2014–2023", teams: "India Women, Railways", matches: 144, runs: 145, centuries: 0, hs: "18", wickets: 175,
+                honors: "71 ODI Wickets, 58 T20I Wickets, 2017 World Cup Finalist",
+                bio1: "A disciplined left-arm orthodox spinner from Karnataka, Rajeshwari Gayakwad kept batters quiet and picked up crucial wickets across formats.",
+                bio2: "She claimed 175 international wickets across Tests, ODIs, and T20Is."
+            }),
+            makePlayer({
+                name: "Sneh Rana", role: "All-Rounder", legend: false, women: true, dob: "February 18, 1994",
+                birthplace: "Mussoorie, Uttarakhand", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "2014–Present", teams: "India Women, Railways, Gujarat Giants Women", matches: 76, runs: 540, centuries: 0, hs: "80", wickets: 84,
+                honors: "Unbeaten Debut Test Save (80* & 4 Wickets vs England, 2021)",
+                bio1: "An off-spinning all-rounder from Uttarakhand, Sneh Rana is admired for fighting resilience with bat and ball.",
+                bio2: "She marked her Test return in 2021 with 80* and four wickets to help save the match in Bristol."
+            }),
+            makePlayer({
+                name: "Renuka Singh Thakur", role: "Bowler", legend: false, women: true, dob: "February 1, 1996",
+                birthplace: "Shimla, Himachal Pradesh", batting: "Right-hand bat", bowling: "Right-arm medium-fast",
+                span: "2021–Present", teams: "India Women, Himachal Pradesh, Royal Challengers Bengaluru Women", matches: 92, runs: 35, centuries: 0, hs: "9", wickets: 115,
+                honors: "2022 Commonwealth Games Silver Medalist, 5/18 vs England",
+                bio1: "Generating sharp swing with the new ball from Himachal Pradesh, Renuka Singh Thakur became a potent powerplay bowler for India.",
+                bio2: "She captured 5/18 in a T20I against England and helped India win silver at the 2022 Commonwealth Games."
+            }),
+            makePlayer({
+                name: "Radha Yadav", role: "Bowler", legend: false, women: true, dob: "April 21, 2000",
+                birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Slow left-arm orthodox",
+                span: "2018–Present", teams: "India Women, Baroda, Delhi Capitals Women", matches: 95, runs: 190, centuries: 0, hs: "26", wickets: 108,
+                honors: "Agile Left-Arm Spinner & Gun Fielder for India Women",
+                bio1: "A sharp left-arm orthodox spinner and athletic fielder from Mumbai, Radha Yadav has been a lively presence in India's white-ball squads.",
+                bio2: "She has crossed 100 international wickets across ODIs and T20Is."
+            }),
+            makePlayer({
+                name: "Anjum Chopra", role: "Batter", legend: true, women: true, dob: "May 20, 1977",
+                birthplace: "New Delhi, Delhi", batting: "Left-hand bat", bowling: "Right-arm medium",
+                span: "1995–2012", teams: "India Women, Railways", matches: 162, runs: 3325, centuries: 1, hs: "100", wickets: 10,
+                honors: "First Indian Woman to Score a Century in an ODI World Cup (1999), Padma Shri",
+                bio1: "A stylish left-handed batter and former India captain, Anjum Chopra represented India across four ODI World Cups and multiple Test series.",
+                bio2: "She became the first Indian woman to hit a World Cup ODI century (1999) and earned the Padma Shri."
+            }),
+            makePlayer({
+                name: "Shantha Rangaswamy", role: "All-Rounder", legend: true, women: true, dob: "January 1, 1954",
+                birthplace: "Chennai, Tamil Nadu", batting: "Left-hand bat", bowling: "Right-arm medium",
+                span: "1976–1991", teams: "India Women, Karnataka", matches: 35, runs: 1044, centuries: 1, hs: "108", wickets: 32,
+                honors: "First Captain of Indian Women's Cricket, First Indian Woman Test Centurion (108)",
+                bio1: "As the inaugural captain of the Indian women's cricket team and its first Test centurion, Shantha Rangaswamy laid historic foundations for the sport.",
+                bio2: "She scored 108 against New Zealand in 1977 and earned the Arjuna Award and Lifetime Achievement honor."
+            }),
+            makePlayer({
+                name: "Mansoor Ali Khan Pataudi", role: "Batter", legend: true, dob: "January 5, 1941",
+                birthplace: "Bhopal, Madhya Pradesh", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "1961–1975", teams: "India, Delhi", matches: 46, runs: 2793, centuries: 6, hs: "203*", wickets: 1,
+                honors: "Youngest Test Captain of India (Age 21), First Overseas Test Series Win in NZ (1968)",
+                bio1: "Playing with sight in one eye following a car accident, Tiger Pataudi captained India from age 21 with daring leadership and sharp reflexes.",
+                bio2: "He scored 2,793 Test runs including an unbeaten 203 in Delhi and led India to its first-ever overseas Test series victory in New Zealand."
+            }),
+            makePlayer({
+                name: "Bishan Singh Bedi", role: "Bowler", legend: true, dob: "September 25, 1946",
+                birthplace: "Amritsar, Punjab", batting: "Left-hand bat", bowling: "Slow left-arm orthodox",
+                span: "1966–1979", teams: "India, Delhi", matches: 77, runs: 652, centuries: 0, hs: "50*", wickets: 273,
+                honors: "266 Test Wickets, Member of India's Famous Spin Quartet",
+                bio1: "A poet of left-arm spin, Bishan Singh Bedi enchanted cricket with hypnotic flight, drift, and subtle pace variations.",
+                bio2: "He claimed 266 Test wickets—the highest by an Indian bowler at his retirement—and captained India in 22 Tests."
+            }),
+            makePlayer({
+                name: "Erapalli Prasanna", role: "Bowler", legend: true, dob: "May 22, 1940",
+                birthplace: "Bengaluru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "1962–1978", teams: "India, Karnataka", matches: 49, runs: 735, centuries: 0, hs: "37", wickets: 189,
+                honors: "189 Test Wickets, Padma Bhushan, Spin Quartet Icon",
+                bio1: "An intelligent and deceptive off-spinner, Erapalli Prasanna outwitted batters with changes of trajectory and loop.",
+                bio2: "He took 189 Test wickets in 49 matches and played a major role in India's historic 1967–68 series win in New Zealand."
+            }),
+            makePlayer({
+                name: "Bhagwat Chandrasekhar", role: "Bowler", legend: true, dob: "May 17, 1945",
+                birthplace: "Mysuru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm legbreak",
+                span: "1964–1979", teams: "India, Karnataka", matches: 59, runs: 171, centuries: 0, hs: "22*", wickets: 245,
+                honors: "242 Test Wickets, 6/38 at The Oval (1971) & 6/52 at Melbourne (1977)",
+                bio1: "Overcoming childhood polio in his bowling arm, BS Chandrasekhar bowled rapid, unpredictable leg-breaks that stunned top batters worldwide.",
+                bio2: "His 6/38 at The Oval in 1971 powered India's maiden Test victory in England, and he finished with 242 Test wickets."
+            }),
+            makePlayer({
+                name: "Srinivas Venkataraghavan", role: "Bowler", legend: true, dob: "April 21, 1945",
+                birthplace: "Chennai, Tamil Nadu", batting: "Right-hand bat", bowling: "Right-arm offbreak",
+                span: "1965–1983", teams: "India, Tamil Nadu", matches: 72, runs: 800, centuries: 0, hs: "64", wickets: 161,
+                honors: "156 Test Wickets, 1975 & 1979 World Cup Captain",
+                bio1: "A sharp-eyed off-spinner and safe close catcher, S. Venkataraghavan captained India at the first two Cricket World Cups in 1975 and 1979.",
+                bio2: "He claimed 156 Test wickets and 5 ODI wickets across an eighteen-year international career."
+            }),
+            makePlayer({
+                name: "Dilip Vengsarkar", role: "Batter", legend: true, dob: "April 6, 1956",
+                birthplace: "Rajapur, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "1976–1992", teams: "India, Mumbai", matches: 245, runs: 10372, centuries: 18, hs: "166", wickets: 0,
+                honors: "Three Consecutive Test Centuries at Lord's, 6,868 Test Runs",
+                bio1: "Known as 'Colonel', Dilip Vengsarkar mastered the home of cricket at Lord's with three consecutive Test hundreds.",
+                bio2: "He scored 6,868 Test runs with 17 Test centuries and 3,508 ODI runs."
+            }),
+            makePlayer({
+                name: "Mohinder Amarnath", role: "All-Rounder", legend: true, dob: "September 24, 1950",
+                birthplace: "Patiala, Punjab", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "1969–1988", teams: "India, Delhi", matches: 154, runs: 6304, centuries: 13, hs: "138", wickets: 87,
+                honors: "Player of the Match in 1983 World Cup Semi-Final & Final, 55 Test Wickets",
+                bio1: "A courageous batter against short-pitched pace and gritty medium-pacer, Mohinder Amarnath rose to every big occasion.",
+                bio2: "He earned Player of the Match awards in both the 1983 World Cup semi-final and final."
+            }),
+            makePlayer({
+                name: "Navjot Singh Sidhu", role: "Batter", legend: false, dob: "October 20, 1963",
+                birthplace: "Patiala, Punjab", batting: "Right-hand bat", bowling: "Right-arm medium",
+                span: "1983–1999", teams: "India, Punjab", matches: 172, runs: 4416, centuries: 15, hs: "201", wickets: 0,
+                honors: "3,202 Test Runs, 3,991 ODI Runs, Aggressive Spin Hitter",
+                bio1: "A clean striker of spin and determined top-order batter from Patiala, Navjot Singh Sidhu compiled runs in both Tests and ODIs.",
+                bio2: "He scored nine Test centuries and six ODI centuries across sixteen years."
+            }),
+            makePlayer({
+                name: "Nayan Mongia", role: "Wicketkeeper", legend: false, dob: "December 19, 1969",
+                birthplace: "Vadodara, Gujarat", batting: "Left-hand bat", bowling: "None",
+                span: "1994–2001", teams: "India, Baroda", matches: 184, runs: 2712, centuries: 1, hs: "152", wickets: 0,
+                honors: "1,442 Test Runs, 1,272 ODI Runs, 1999 World Cup Squad",
+                bio1: "A tidy wicketkeeper and left-handed batter from Vadodara, Nayan Mongia kept wickets in 44 Tests and 140 ODIs for India.",
+                bio2: "He scored a memorable Test century (152) against Australia in New Delhi in 1996."
+            })
+        ];
+
+        // Ensure we have exactly 100 distinct Indian cricketers
+        const extraIndianCricketers = [
+            { name: "Vijay Merchant", role: "Batter", legend: true, dob: "October 12, 1911", birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm medium", span: "1933–1951", teams: "India, Mumbai", matches: 10, runs: 859, centuries: 3, hs: "154", wickets: 0, honors: "First-Class Average 71.77, 154 in England (1936)" },
+            { name: "Vijay Hazare", role: "Batter", legend: true, dob: "March 11, 1915", birthplace: "Sangli, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm medium", span: "1946–1953", teams: "India, Baroda", matches: 30, runs: 2192, centuries: 7, hs: "164*", wickets: 20, honors: "Former India Test Captain, First Indian to 100 Test Wickets Equivalent in First-Class" },
+            { name: "Polly Umrigar", role: "All-Rounder", legend: true, dob: "March 29, 1926", birthplace: "Solapur, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm medium & offbreak", span: "1948–1962", teams: "India, Mumbai", matches: 59, runs: 3631, centuries: 12, hs: "223", wickets: 35, honors: "First Indian Batter with 3,000+ Test Runs & Double Century" },
+            { name: "Subhash Gupte", role: "Bowler", legend: true, dob: "December 11, 1929", birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Right-arm legbreak", span: "1951–1961", teams: "India, Mumbai", matches: 36, runs: 183, centuries: 0, hs: "26", wickets: 149, honors: "9/102 vs West Indies at Kanpur (1958)" },
+            { name: "Farokh Engineer", role: "Wicketkeeper", legend: true, dob: "February 25, 1938", birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "None", span: "1961–1975", teams: "India, Mumbai", matches: 51, runs: 2801, centuries: 2, hs: "121", wickets: 0, honors: "2,611 Test Runs, Swashbuckling Keeper-Batter" },
+            { name: "Gundappa Viswanath", role: "Batter", legend: true, dob: "February 12, 1949", birthplace: "Bhadravati, Karnataka", batting: "Right-hand bat", bowling: "Right-arm legbreak", span: "1969–1983", teams: "India, Karnataka", matches: 116, runs: 6322, centuries: 14, hs: "222", wickets: 1, honors: "6,080 Test Runs, 97* at Chennai vs West Indies (1974–75)" },
+            { name: "Kirti Azad", role: "All-Rounder", legend: false, dob: "January 2, 1959", birthplace: "Purnia, Bihar", batting: "Right-hand bat", bowling: "Right-arm offbreak", span: "1980–1986", teams: "India, Delhi", matches: 32, runs: 505, centuries: 0, hs: "84", wickets: 10, honors: "1983 World Cup Winner" },
+            { name: "Roger Binny", role: "All-Rounder", legend: false, dob: "July 19, 1955", birthplace: "Bengaluru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm medium-fast", span: "1979–1987", teams: "India, Karnataka", matches: 99, runs: 1490, centuries: 0, hs: "83*", wickets: 124, honors: "Leading Wicket-Taker in 1983 World Cup (18 Wickets)" },
+            { name: "Madan Lal", role: "All-Rounder", legend: false, dob: "March 20, 1951", birthplace: "Kolkata, West Bengal", batting: "Right-hand bat", bowling: "Right-arm medium", span: "1974–1987", teams: "India, Delhi", matches: 106, runs: 1441, centuries: 0, hs: "74", wickets: 144, honors: "1983 World Cup Winner (Key Wickets in Final)" },
+            { name: "Syed Kirmani", role: "Wicketkeeper", legend: true, dob: "December 29, 1949", birthplace: "Chennai, Tamil Nadu", batting: "Right-hand bat", bowling: "None", span: "1976–1986", teams: "India, Karnataka", matches: 137, runs: 3127, centuries: 2, hs: "102", wickets: 0, honors: "1983 World Cup Best Wicket-Keeper, 198 Test Dismissals" },
+            { name: "Ravi Shastri", role: "All-Rounder", legend: true, dob: "May 27, 1962", birthplace: "Mumbai, Maharashtra", batting: "Right-hand bat", bowling: "Slow left-arm orthodox", span: "1981–1992", teams: "India, Mumbai", matches: 230, runs: 6938, centuries: 15, hs: "206", wickets: 280, honors: "Champion of Champions (1985), Six Sixes in a First-Class Over" },
+            { name: "Sanjay Manjrekar", role: "Batter", legend: false, dob: "July 12, 1965", birthplace: "Mangaluru, Karnataka", batting: "Right-hand bat", bowling: "Right-arm medium", span: "1987–1996", teams: "India, Mumbai", matches: 111, runs: 4199, centuries: 5, hs: "218", wickets: 0, honors: "3,207 Test Runs, 218 vs Pakistan" },
+            { name: "Vinod Kambli", role: "Batter", legend: false, dob: "January 18, 1972", birthplace: "Mumbai, Maharashtra", batting: "Left-hand bat", bowling: "Right-arm offbreak", span: "1991–2000", teams: "India, Mumbai", matches: 121, runs: 3561, centuries: 6, hs: "227", wickets: 1, honors: "Test Average 54.20, Two Test Double Centuries" },
+            { name: "Debashish Mohanty", role: "Bowler", legend: false, dob: "July 20, 1976", birthplace: "Bhubaneswar, Odisha", batting: "Right-hand bat", bowling: "Right-arm medium-fast", span: "1997–2001", teams: "India, Odisha", matches: 47, runs: 48, centuries: 0, hs: "11*", wickets: 61, honors: "57 ODI Wickets, 1999 World Cup Squad" }
+        ];
+
+        const seenNames = new Set(cricketersData.map(x => x.name.toLowerCase()));
+        for (const item of extraIndianCricketers) {
+            if (cricketersData.length >= 100) break;
+            if (!seenNames.has(item.name.toLowerCase())) {
+                seenNames.add(item.name.toLowerCase());
+                cricketersData.push(makePlayer(item));
+            }
+        }
+
+        const fallbackRoster = [
+            ["Abhinav Mukund", "Batter", "January 6, 1990", "Chennai, Tamil Nadu", "Left-hand bat", "Right-arm legbreak", "2011–2017", "India, Tamil Nadu", 7, 211, 0, "81", 0],
+            ["Faiz Fazal", "Batter", "September 7, 1985", "Nagpur, Maharashtra", "Left-hand bat", "Right-arm medium", "2016–2016", "India, Vidarbha", 1, 25, 0, "25", 0],
+            ["Siddharth Kaul", "Bowler", "May 19, 1990", "Pathankot, Punjab", "Right-hand bat", "Right-arm medium-fast", "2018–2018", "India, Punjab", 6, 3, 0, "3*", 4],
+            ["Sandeep Sharma", "Bowler", "May 18, 1993", "Jalandhar, Punjab", "Right-hand bat", "Right-arm medium", "2015–2015", "India, Punjab", 2, 0, 0, "0*", 1],
+            ["Karn Sharma", "Bowler", "October 23, 1987", "Mathura, Uttar Pradesh", "Left-hand bat", "Right-arm legbreak", "2014–2014", "India, Railways", 2, 13, 0, "10", 1],
+            ["Parvez Rasool", "All-Rounder", "February 13, 1989", "Bijbehara, Jammu & Kashmir", "Right-hand bat", "Right-arm offbreak", "2014–2017", "India, Jammu & Kashmir", 2, 1, 0, "1", 2],
+            ["Gurkeerat Singh Mann", "All-Rounder", "June 29, 1990", "Muktsar, Punjab", "Right-hand bat", "Right-arm offbreak", "2016–2019", "India, Punjab", 3, 13, 0, "9", 0],
+            ["Rishi Dhawan", "All-Rounder", "February 19, 1990", "Shimla, Himachal Pradesh", "Right-hand bat", "Right-arm medium-fast", "2016–2016", "India, Himachal Pradesh", 4, 12, 0, "6", 1],
+            ["Barinder Sran", "Bowler", "December 10, 1992", "Sirsa, Haryana", "Left-hand bat", "Left-arm medium-fast", "2016–2016", "India, Chandigarh", 8, 10, 0, "9*", 7],
+            ["Mayank Agarwal", "Batter", "February 16, 1991", "Bengaluru, Karnataka", "Right-hand bat", "Right-arm offbreak", "2018–2022", "India, Karnataka", 26, 1574, 4, "221", 0],
+            ["Tanush Kotian", "All-Rounder", "October 16, 1998", "Mumbai, Maharashtra", "Right-hand bat", "Right-arm offbreak", "2024–Present", "Mumbai", 35, 1180, 2, "120*", 98],
+            ["Avesh Khan", "Bowler", "December 13, 1996", "Indore, Madhya Pradesh", "Right-hand bat", "Right-arm fast-medium", "2022–Present", "India, Madhya Pradesh", 33, 28, 0, "11*", 32],
+            ["Akash Deep", "Bowler", "December 15, 1996", "Dehri, Bihar", "Right-hand bat", "Right-arm fast-medium", "2024–Present", "India, Bengal", 7, 42, 0, "31", 15],
+            ["Naman Ojha", "Wicketkeeper", "July 20, 1983", "Ujjain, Madhya Pradesh", "Right-hand bat", "Right-arm medium", "2010–2015", "India, Madhya Pradesh", 5, 36, 0, "21", 0],
+            ["Pankaj Singh", "Bowler", "May 6, 1985", "Sultanpur, Uttar Pradesh", "Right-hand bat", "Right-arm medium-fast", "2010–2014", "India, Rajasthan", 3, 12, 0, "6*", 2],
+            ["Subramaniya Badrinath", "Batter", "August 30, 1980", "Chennai, Tamil Nadu", "Right-hand bat", "Right-arm offbreak", "2008–2011", "India, Tamil Nadu", 9, 143, 0, "56", 0],
+            ["Wasim Jaffer", "Batter", "February 16, 1978", "Mumbai, Maharashtra", "Right-hand bat", "Right-arm offbreak", "2000–2008", "India, Mumbai", 33, 1954, 5, "212", 2],
+            ["Saurabh Tiwary", "Batter", "December 20, 1989", "Jamshedpur, Jharkhand", "Left-hand bat", "Right-arm offbreak", "2010–2010", "India, Jharkhand", 3, 49, 0, "37*", 0]
+        ];
+
+        for (const r of fallbackRoster) {
+            if (cricketersData.length >= 100) break;
+            if (!seenNames.has(r[0].toLowerCase())) {
+                seenNames.add(r[0].toLowerCase());
+                cricketersData.push(makePlayer({
+                    name: r[0], role: r[1], dob: r[2], birthplace: r[3],
+                    batting: r[4], bowling: r[5], span: r[6], teams: r[7],
+                    matches: r[8], runs: r[9], centuries: r[10], hs: String(r[11]), wickets: r[12]
+                }));
+            }
+        }
+
+        // Application State
+        let activeCategory = "All";
+        let searchQuery = "";
+        let savedOnly = false;
+        let savedIds = new Set(JSON.parse(localStorage.getItem("bca_saved_ids") || "[]"));
+        let compareIds = [];
+        let currentModalPlayerId = null;
+
+        // Initialize Page
+        window.onload = function () {
+            updateCountsAndStats();
+            updateSavedUI();
+            updateCompareBar();
+            renderPlayers();
+        };
+
+        function updateCountsAndStats() {
+            const total = cricketersData.length;
+            const batters = cricketersData.filter(p => p.role === "Batter").length;
+            const bowlers = cricketersData.filter(p => p.role === "Bowler").length;
+            const allRounders = cricketersData.filter(p => p.role === "All-Rounder").length;
+            const wKs = cricketersData.filter(p => p.role === "Wicketkeeper").length;
+            const women = cricketersData.filter(p => p.isWomen).length;
+            const legends = cricketersData.filter(p => p.isLegend).length;
+
+            document.getElementById("pillCountAll").textContent = total;
+            document.getElementById("pillCountBatter").textContent = batters;
+            document.getElementById("pillCountBowler").textContent = bowlers;
+            document.getElementById("pillCountAllRounder").textContent = allRounders;
+            document.getElementById("pillCountWK").textContent = wKs;
+            document.getElementById("pillCountWomen").textContent = women;
+            document.getElementById("pillCountLegend").textContent = legends;
+
+            document.getElementById("statTotalPlayers").textContent = total;
+            document.getElementById("totalIndexedCount").textContent = total;
+
+            const sumRuns = cricketersData.reduce((acc, p) => acc + (Number(p.runs) || 0), 0);
+            const sumWickets = cricketersData.reduce((acc, p) => acc + (Number(p.wickets) || 0), 0);
+
+            document.getElementById("statAggregateRuns").textContent = `${Math.round(sumRuns / 1000)}K+`;
+            document.getElementById("statAggregateWickets").textContent = sumWickets >= 1000 ? `${(sumWickets / 1000).toFixed(1)}K+` : `${sumWickets}`;
+        }
+
+        function setCategory(cat) {
+            activeCategory = cat;
+            document.querySelectorAll(".cat-pill").forEach(btn => {
+                const isSelected = btn.getAttribute("data-cat") === cat;
+                if (isSelected) {
+                    btn.className = "cat-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap bg-blue-600 text-white shadow-xs";
+                } else if (btn.getAttribute("data-cat") === "Women") {
+                    btn.className = "cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-emerald-50/90 text-emerald-800 hover:bg-emerald-100/90 border border-emerald-300/70";
+                } else if (btn.getAttribute("data-cat") === "Legend") {
+                    btn.className = "cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-amber-50/90 text-amber-800 hover:bg-amber-100/90 border border-amber-300/70";
+                } else {
+                    btn.className = "cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap bg-white/80 text-slate-700 hover:bg-white border border-slate-200/80";
+                }
+            });
+            renderPlayers();
+        }
+
+        function handleSearchInput() {
+            const input = document.getElementById("searchInput");
+            searchQuery = input.value.trim().toLowerCase();
+            document.getElementById("clearSearchBtn").classList.toggle("hidden", searchQuery.length === 0);
+            renderPlayers();
+        }
+
+        function clearSearch() {
+            document.getElementById("searchInput").value = "";
+            searchQuery = "";
+            document.getElementById("clearSearchBtn").classList.add("hidden");
+            renderPlayers();
+        }
+
+        function toggleSavedOnly() {
+            savedOnly = !savedOnly;
+            updateSavedUI();
+            renderPlayers();
+        }
+
+        function updateSavedUI() {
+            document.getElementById("savedCountBadge").textContent = savedIds.size;
+            const btn = document.getElementById("savedToggleBtn");
+            if (savedOnly) {
+                btn.className = "inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-amber-400 text-slate-950 border border-amber-300 text-xs font-extrabold transition-all whitespace-nowrap";
+            } else {
+                btn.className = "inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/90 hover:bg-white border border-slate-200/90 text-xs font-bold text-slate-800 transition-all whitespace-nowrap shadow-2xs";
+            }
+        }
+
+        function resetAllFilters() {
+            clearSearch();
+            savedOnly = false;
+            updateSavedUI();
+            document.getElementById("sortSelect").value = "featured";
+            setCategory("All");
+        }
+
+        function renderPlayers() {
+            const grid = document.getElementById("playersGrid");
+            const emptyState = document.getElementById("emptyState");
+            const sortBy = document.getElementById("sortSelect").value;
+
+            let list = cricketersData.filter(p => {
+                if (savedOnly && !savedIds.has(p.id)) return false;
+
+                if (activeCategory === "Women" && !p.isWomen) return false;
+                if (activeCategory === "Legend" && !p.isLegend) return false;
+                if (!["All", "Women", "Legend"].includes(activeCategory) && p.role !== activeCategory) return false;
+
+                if (searchQuery) {
+                    const blob = [p.name, p.role, p.birthplace, p.batting, p.bowling, p.teams, p.span, p.honors].join(" ").toLowerCase();
+                    if (!blob.includes(searchQuery)) return false;
+                }
+                return true;
+            });
+
+            if (sortBy === "runsDesc") list.sort((a, b) => b.runs - a.runs);
+            else if (sortBy === "wicketsDesc") list.sort((a, b) => b.wickets - a.wickets);
+            else if (sortBy === "centuriesDesc") list.sort((a, b) => b.centuries - a.centuries);
+            else if (sortBy === "matchesDesc") list.sort((a, b) => b.matches - a.matches);
+            else if (sortBy === "nameAsc") list.sort((a, b) => a.name.localeCompare(b.name));
+
+            document.getElementById("visibleCount").textContent = list.length;
+            const summaryParts = [];
+            if (activeCategory !== "All") summaryParts.push(activeCategory);
+            if (savedOnly) summaryParts.push("Saved Squad");
+            if (searchQuery) summaryParts.push(`"${searchQuery}"`);
+            document.getElementById("filterSummaryText").textContent = summaryParts.length ? `• ${summaryParts.join(" / ")}` : "";
+
+            if (list.length === 0) {
+                grid.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                return;
+            }
+            emptyState.classList.add("hidden");
+
+            grid.innerHTML = list.map((p, idx) => {
+                const isSaved = savedIds.has(p.id);
+                const isCompared = compareIds.includes(p.id);
+
+                return `
+                    <article class="group bright-glass hover:bg-white/95 hover:border-blue-300/90 rounded-3xl p-5 transition-all duration-200 flex flex-col justify-between">
+                        <div>
+                            <!-- Card Top Row: Name, Badges & Actions (No Image/Avatar) -->
+                            <div class="flex items-start justify-between gap-2.5 mb-3.5">
+                                <div class="min-w-0">
+                                    <span class="text-[11px] font-bold text-slate-500">#${idx + 1} • ${p.span}</span>
+                                    <h3 onclick="openProfileModal('${p.id}')" class="text-lg font-extrabold text-slate-900 group-hover:text-blue-700 cursor-pointer truncate mt-0.5 transition-colors">
+                                        ${p.name}
+                                    </h3>
+                                    <div class="flex flex-wrap items-center gap-1.5 mt-1.5">
+                                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                            ${p.role}
+                                        </span>
+                                        ${p.isWomen ? `<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-sky-50 text-sky-700 border border-sky-200">Women</span>` : ''}
+                                        ${p.isLegend ? `<span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200"><i class="fa-solid fa-crown mr-0.5"></i>Legend</span>` : ''}
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-1 shrink-0">
+                                    <button onclick="toggleCompare('${p.id}')" title="Compare Cricketer" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs transition-colors ${isCompared ? 'bg-blue-600 text-white font-black' : 'bg-white/85 text-slate-600 hover:text-blue-700 border border-slate-200'}">
+                                        <i class="fa-solid fa-scale-balanced"></i>
+                                    </button>
+                                    <button onclick="toggleBookmark('${p.id}')" title="Save Cricketer" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs transition-colors ${isSaved ? 'bg-amber-100 text-amber-700 border border-amber-300' : 'bg-white/85 text-slate-500 hover:text-amber-600 border border-slate-200'}">
+                                        <i class="${isSaved ? 'fa-solid' : 'fa-regular'} fa-bookmark"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Birth & Style Details -->
+                            <div class="bg-white/65 border border-slate-200/80 rounded-2xl p-3 mb-3.5 text-xs space-y-1.5">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-slate-500"><i class="fa-solid fa-cake-candles text-amber-600 mr-1"></i>Born:</span>
+                                    <span class="text-slate-800 font-semibold text-right">${p.dob}</span>
+                                </div>
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-slate-500"><i class="fa-solid fa-location-dot text-emerald-600 mr-1"></i>Place:</span>
+                                    <span class="text-slate-800 font-semibold text-right truncate max-w-[190px]" title="${p.birthplace}">${p.birthplace}</span>
+                                </div>
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-slate-500"><i class="fa-solid fa-baseball-bat-ball text-blue-600 mr-1"></i>Style:</span>
+                                    <span class="text-slate-700 font-medium text-right truncate max-w-[190px]" title="${p.batting} • ${p.bowling}">${p.batting}</span>
+                                </div>
+                            </div>
+
+                            <!-- Stats Strip -->
+                            <div class="grid grid-cols-4 gap-1.5 mb-3.5 text-center">
+                                <div class="bg-white/75 rounded-xl p-2 border border-slate-200/80">
+                                    <div class="text-[10px] text-slate-500 font-semibold">Runs</div>
+                                    <div class="text-xs sm:text-sm font-black text-emerald-700">${p.runs.toLocaleString()}</div>
+                                </div>
+                                <div class="bg-white/75 rounded-xl p-2 border border-slate-200/80">
+                                    <div class="text-[10px] text-slate-500 font-semibold">100s</div>
+                                    <div class="text-xs sm:text-sm font-black text-amber-700">${p.centuries}</div>
+                                </div>
+                                <div class="bg-white/75 rounded-xl p-2 border border-slate-200/80">
+                                    <div class="text-[10px] text-slate-500 font-semibold">HS</div>
+                                    <div class="text-xs sm:text-sm font-black text-blue-700">${p.hs}</div>
+                                </div>
+                                <div class="bg-white/75 rounded-xl p-2 border border-slate-200/80">
+                                    <div class="text-[10px] text-slate-500 font-semibold">Wkts</div>
+                                    <div class="text-xs sm:text-sm font-black text-rose-700">${p.wickets}</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openProfileModal('${p.id}')" class="w-full py-2.5 rounded-xl bg-white/90 hover:bg-blue-600 text-slate-800 hover:text-white border border-slate-200 hover:border-blue-600 font-extrabold text-xs transition-all flex items-center justify-center gap-1.5">
+                            <span>View Full Career Dossier</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        // ================= DOSSIER MODAL =================
+        function openProfileModal(id) {
+            const p = cricketersData.find(x => x.id === id);
+            if (!p) return;
+            currentModalPlayerId = p.id;
+
+            document.getElementById("modalRolePill").textContent = p.role;
+            document.getElementById("modalSpanPill").textContent = p.span;
+            document.getElementById("modalName").textContent = p.name;
+            document.getElementById("modalTeamsLine").textContent = `Teams: ${p.teams}`;
+
+            document.getElementById("modalDob").textContent = p.dob;
+            document.getElementById("modalBirthplace").textContent = p.birthplace;
+            document.getElementById("modalBatting").textContent = p.batting;
+            document.getElementById("modalBowling").textContent = p.bowling;
+
+            document.getElementById("modalRuns").textContent = p.runs.toLocaleString();
+            document.getElementById("modalMatches").textContent = p.matches;
+            document.getElementById("modalCenturies").textContent = p.centuries;
+            document.getElementById("modalHighScore").textContent = p.hs;
+            document.getElementById("modalWickets").textContent = p.wickets;
+
+            document.getElementById("modalBioParagraphs").innerHTML = p.bioParagraphs.map(para => `<p>${para}</p>`).join("");
+            document.getElementById("modalHonors").textContent = p.honors;
+
+            syncModalButtons(p.id);
+            document.getElementById("profileModal").classList.remove("hidden");
+            document.body.style.overflow = "hidden";
+        }
+
+        function syncModalButtons(id) {
+            const bmBtn = document.getElementById("modalBookmarkBtn");
+            const isSaved = savedIds.has(id);
+            bmBtn.innerHTML = `<i class="${isSaved ? 'fa-solid' : 'fa-regular'} fa-bookmark"></i>`;
+            bmBtn.onclick = () => {
+                toggleBookmark(id);
+                syncModalButtons(id);
+            };
+
+            const cmpBtn = document.getElementById("modalCompareToggleBtn");
+            const isComp = compareIds.includes(id);
+            cmpBtn.textContent = isComp ? "In Comparator ✓" : "Add to Comparator";
+            cmpBtn.onclick = () => {
+                toggleCompare(id);
+                syncModalButtons(id);
+            };
+        }
+
+        // ================= BOOKMARKS & COMPARATOR =================
+        function toggleBookmark(id) {
+            const p = cricketersData.find(x => x.id === id);
+            if (savedIds.has(id)) {
+                savedIds.delete(id);
+                showToast(`Removed ${p ? p.name : "cricketer"} from Saved`);
+            } else {
+                savedIds.add(id);
+                showToast(`Saved ${p ? p.name : "cricketer"} to your squad`);
+            }
+            localStorage.setItem("bca_saved_ids", JSON.stringify([...savedIds]));
+            updateSavedUI();
+            renderPlayers();
+        }
+
+        function toggleCompare(id) {
+            const p = cricketersData.find(x => x.id === id);
+            if (!p) return;
+            const idx = compareIds.indexOf(id);
+            if (idx > -1) {
+                compareIds.splice(idx, 1);
+                showToast(`Removed ${p.name} from comparison`);
+            } else {
+                if (compareIds.length >= 3) {
+                    showToast("Compare up to 3 Indian cricketers at a time");
+                    return;
+                }
+                compareIds.push(id);
+                showToast(`Added ${p.name} to comparison`);
+            }
+            updateCompareBar();
+            renderPlayers();
+        }
+
+        function clearCompareList() {
+            compareIds = [];
+            updateCompareBar();
+            renderPlayers();
+        }
+
+        function updateCompareBar() {
+            const bar = document.getElementById("compareBar");
+            const chips = document.getElementById("compareChips");
+            document.getElementById("compareCount").textContent = compareIds.length;
+            document.getElementById("launchCompareBtn").disabled = compareIds.length < 2;
+
+            if (compareIds.length === 0) {
+                bar.classList.add("hidden");
+                chips.innerHTML = "";
+                return;
+            }
+            bar.classList.remove("hidden");
+            chips.innerHTML = compareIds.map(id => {
+                const p = cricketersData.find(x => x.id === id);
+                if (!p) return "";
+                return `
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white border border-blue-200 text-xs font-bold text-slate-900 shadow-2xs">
+                        <span>${p.name}</span>
+                        <button onclick="toggleCompare('${p.id}')" class="text-slate-400 hover:text-blue-700"><i class="fa-solid fa-xmark"></i></button>
+                    </span>
+                `;
+            }).join("");
+        }
+
+        function openCompareModal() {
+            if (compareIds.length < 2) return;
+            const selected = compareIds.map(id => cricketersData.find(x => x.id === id)).filter(Boolean);
+
+            const rows = [
+                { label: "Role", fn: p => p.role },
+                { label: "Career Span", fn: p => p.span },
+                { label: "Birthplace", fn: p => p.birthplace },
+                { label: "Batting Style", fn: p => p.batting },
+                { label: "Bowling Style", fn: p => p.bowling },
+                { label: "Matches", fn: p => p.matches },
+                { label: "Total Runs", fn: p => p.runs.toLocaleString(), highlight: true },
+                { label: "Centuries", fn: p => p.centuries },
+                { label: "Highest Score", fn: p => p.hs },
+                { label: "Wickets", fn: p => p.wickets }
+            ];
+
+            document.getElementById("compareTableContainer").innerHTML = `
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                        <tr class="border-b border-slate-200">
+                            <th class="py-3 px-3 text-slate-500 font-bold">Metric</th>
+                            ${selected.map(p => `<th class="py-3 px-3 text-slate-900 font-black">${p.name}</th>`).join("")}
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200/80">
+                        ${rows.map(r => `
+                            <tr class="${r.highlight ? 'bg-emerald-50/80 font-bold text-emerald-800' : 'text-slate-800'}">
+                                <td class="py-3 px-3 text-slate-500 font-semibold">${r.label}</td>
+                                ${selected.map(p => `<td class="py-3 px-3 font-bold">${r.fn(p)}</td>`).join("")}
+                            </tr>
+                        `).join("")}
+                    </tbody>
+                </table>
+            `;
+
+            document.getElementById("compareModal").classList.remove("hidden");
+            document.body.style.overflow = "hidden";
+        }
+
+        // ================= ADD CRICKETER MODAL =================
+        function openAddModal() {
+            document.getElementById("addPlayerModal").classList.remove("hidden");
+            document.body.style.overflow = "hidden";
+        }
+
+        function handleAddCricketer(e) {
+            e.preventDefault();
+            const name = document.getElementById("addName").value.trim();
+            const role = document.getElementById("addRole").value;
+            const dob = document.getElementById("addDob").value.trim();
+            const birthplace = document.getElementById("addBirthplace").value.trim();
+            const batting = document.getElementById("addBatting").value.trim();
+            const bowling = document.getElementById("addBowling").value.trim();
+            const runs = parseInt(document.getElementById("addRuns").value, 10) || 0;
+            const matches = parseInt(document.getElementById("addMatches").value, 10) || 1;
+            const centuries = parseInt(document.getElementById("addCenturies").value, 10) || 0;
+            const hs = document.getElementById("addHighScore").value.trim() || "0";
+            const wickets = parseInt(document.getElementById("addWickets").value, 10) || 0;
+            const teams = document.getElementById("addTeams").value.trim() || "India";
+            const span = document.getElementById("addSpan").value.trim() || "Present";
+            const bio = document.getElementById("addBio").value.trim();
+            const legend = document.getElementById("addIsLegend").checked;
+            const women = document.getElementById("addIsWomen").checked;
+
+            const newEntry = makePlayer({
+                id: `${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${Date.now()}`,
+                name, role, dob, birthplace, batting, bowling,
+                span, teams, matches, runs, centuries, hs, wickets,
+                legend, women, bio1: bio
+            });
+
+            cricketersData.unshift(newEntry);
+            updateCountsAndStats();
+            renderPlayers();
+            document.getElementById("addCricketerForm").reset();
+            closeModal("addPlayerModal");
+            showToast(`Added ${name} to ATHELETON`);
+        }
+
+        // ================= UTILITIES =================
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.add("hidden");
+            document.body.style.overflow = "";
+        }
+
+        function closeModalOnBackdrop(event, modalId) {
+            if (event.target.id === modalId) {
+                closeModal(modalId);
+            }
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            document.getElementById("toastText").textContent = msg;
+            toast.classList.remove("hidden");
+            toast.classList.add("flex");
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.add("hidden");
+                toast.classList.remove("flex");
+            }, 2600);
+        }
+
+        document.addEventListener("keydown", e => {
+            if (e.key === "Escape") {
+                ["profileModal", "compareModal", "addPlayerModal"].forEach(closeModal);
+            }
+        });
+    </script>
+</body>
+</html>
